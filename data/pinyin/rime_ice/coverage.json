@@ -1,10 +1,10 @@
 {
-  "added_catalog_words": 275,
+  "added_catalog_words": 552,
   "additional_pinyin_pairs": 23370,
   "baseline_catalog_words": 2168043,
-  "catalog_words": 2168318,
-  "default_pairs_with_source_table": 2112294,
-  "default_pairs_without_source_table": 2088924,
+  "catalog_words": 2168595,
+  "default_pairs_with_source_table": 2112571,
+  "default_pairs_without_source_table": 2089201,
   "excluded": {
     "empty_or_control_candidates": 2
   },

@@ -36291,6 +36291,7 @@ ban'hao'jiao'yu	办好教育	1
 ban'hao'le	办好了	1
 ban'hao'le	搬好了	1
 ban'hao'le'ma	办好了吗	1
+ban'hao'le'mei	办好了没	1
 ban'hao'min'sheng'shi'shi	办好民生实事	1
 ban'hao'ren'min'man'yi'jiao'yu	办好人民满意教育	1
 ban'hao'shen'pi	版号审批	1
@@ -94356,6 +94357,7 @@ bo'wu'guan'mian'fei'kai'fang	博物馆免费开放	1
 bo'wu'guan'nei	博物馆内	1
 bo'wu'guan'qi'miao'ye	博物馆奇妙夜	1
 bo'wu'guan'qun	博物馆群	1
+bo'wu'guan're	博物馆热	1
 bo'wu'guan'ren	博物馆人	1
 bo'wu'guan'ri	博物馆日	1
 bo'wu'guan'she'ji	博物馆设计	1
@@ -95154,6 +95156,7 @@ bu'bai'zhi'di	不敗之地	1
 bu'ban	不办	1
 bu'ban	不搬	1
 bu'ban	不辦	1
+bu'ban	补班	1
 bu'ban	補辦	1
 bu'ban	部頒	1
 bu'ban	部颁	1
@@ -100592,6 +100595,7 @@ bu'fu	不敷	1
 bu'fu	不負	1
 bu'fu	不赴	1
 bu'fu	步幅	1
+bu'fu	补服	1
 bu'fu	補附	1
 bu'fu	部副	1
 bu'fu'bai	不腐败	1
@@ -117238,6 +117242,7 @@ bu'teng'tong	不疼痛	1
 bu'teng'wo	不疼我	1
 bu'ti	不提	1
 bu'ti	不替	1
+bu'ti	步梯	1
 bu'ti	補體	1
 bu'ti'ba	不提拔	1
 bu'ti'chang	不提倡	1
@@ -146381,6 +146386,7 @@ chai'jin'zhuang	柴进庄	1
 chai'jing	柴静	1
 chai'jing'qun'bu	釵荊裙布	1
 chai'jing'qun'bu	钗荆裙布	1
+chai'jiu	拆旧	1
 chai'jiu'fang	拆旧房	1
 chai'jiu'fu'ken	拆旧复垦	1
 chai'jiu'jian'xin	拆旧建新	1
@@ -156859,6 +156865,7 @@ chao'cheng'yi'tuan	吵成一团	1
 chao'chi'du	超尺度	1
 chao'chi'jiu	超持久	1
 chao'chong	巢虫	1
+chao'chong	超充	1
 chao'chong'ni	超宠溺	1
 chao'chong'wei'zi	炒茺蔚子	1
 chao'chong'zhan	超充站	1
@@ -163543,6 +163550,7 @@ che'lu	车路	1
 che'lu'shi	车路士	1
 che'lu'xie'tong	车路协同	1
 che'lu'xie'tong'ji'shu	车路协同技术	1
+che'lu'yun	车路云	1
 che'luan'tan	扯乱弹	1
 che'lun	車輪	1
 che'lun'bao'si	车轮抱死	1
@@ -164742,6 +164750,7 @@ che'zai'xi'tong	车载系统	1
 che'zai'xian'shi	车载显示	1
 che'zai'xian'shi'ping	车载显示屏	1
 che'zai'xian'shi'qi	车载显示器	1
+che'zai'xiang'fen	车载香氛	1
 che'zai'xiang'shui	车载香水	1
 che'zai'xiang'xun	车载香薰	1
 che'zai'xiao'cheng'xu	车载小程序	1
@@ -174790,6 +174799,7 @@ cheng'shi'liang'hua'gong'cheng	城市亮化工程	1
 cheng'shi'lie'biao	城市列表	1
 cheng'shi'lie'ren	城市猎人	1
 cheng'shi'lie'ren'ban	城市猎人版	1
+cheng'shi'ling'hang	城市领航	1
 cheng'shi'ling'hun	城市灵魂	1
 cheng'shi'ling'ju'li	城市零距离	1
 cheng'shi'liu'dong	城市流动	1
@@ -175175,6 +175185,7 @@ cheng'shi'xing'zhi	城市性质	1
 cheng'shi'xiu'bu	城市修补	1
 cheng'shi'xiu'xian	城市休闲	1
 cheng'shi'xiu'xian'gong'yuan	城市休闲公园	1
+cheng'shi'xu'hang	城市续航	1
 cheng'shi'xu'qiu	城市需求	1
 cheng'shi'xuan'chuan	城市宣传	1
 cheng'shi'xuan'chuan'pian	城市宣传片	1
@@ -186970,12 +186981,15 @@ chong'wu'bao'xian	宠物保险	1
 chong'wu'bao'zhu	宠物宝珠	1
 chong'wu'bi	宠物币	1
 chong'wu'bi'nan'suo	宠物避难所	1
+chong'wu'bin'yi	宠物殡仪	1
 chong'wu'bin'zang	宠物殡葬	1
 chong'wu'bo'zhu	宠物博主	1
 chong'wu'bu'zhuo	宠物捕捉	1
+chong'wu'can'ting	宠物餐厅	1
 chong'wu'chan'pin	宠物产品	1
 chong'wu'chan'ye	宠物产业	1
 chong'wu'cheng'zhang	宠物成长	1
+chong'wu'chu'jing	宠物出境	1
 chong'wu'chuang	宠物床	1
 chong'wu'da'quan	宠物大全	1
 chong'wu'dai	宠物带	1
@@ -187015,6 +187029,7 @@ chong'wu'gui	宠物龟	1
 chong'wu'hang'ye	宠物行业	1
 chong'wu'he'cheng	宠物合成	1
 chong'wu'hu'li	宠物护理	1
+chong'wu'hu'zhao	宠物护照	1
 chong'wu'huan'hua	宠物幻化	1
 chong'wu'huo'hua	宠物火化	1
 chong'wu'ji	宠物级	1
@@ -187081,6 +187096,7 @@ chong'wu'qing'yuan	宠物情缘	1
 chong'wu'qu'chong	宠物驱虫	1
 chong'wu'quan	宠物圈	1
 chong'wu'quan	宠物犬	1
+chong'wu'ru'jing	宠物入境	1
 chong'wu'sen'lin	宠物森林	1
 chong'wu'shang'dian	宠物商店	1
 chong'wu'shang'ren	宠物伤人	1
@@ -187132,6 +187148,7 @@ chong'wu'xiang'quan	宠物项圈	1
 chong'wu'xiao'fei	宠物消费	1
 chong'wu'xiao'gou	宠物小狗	1
 chong'wu'xiao'jing'ling	宠物小精灵	1
+chong'wu'xin'pian	宠物芯片	1
 chong'wu'xin'xi	宠物信息	1
 chong'wu'xuan'ze	宠物选择	1
 chong'wu'xue'xiao	宠物学校	1
@@ -187144,6 +187161,7 @@ chong'wu'yang'cheng	宠物养成	1
 chong'wu'yao'pin	宠物药品	1
 chong'wu'yi'fu	宠物衣服	1
 chong'wu'yi'liao	宠物医疗	1
+chong'wu'yi'miao	宠物疫苗	1
 chong'wu'yi'sheng	宠物医生	1
 chong'wu'yi'shi	宠物医师	1
 chong'wu'yi'yuan	宠物医院	1
@@ -219534,6 +219552,7 @@ cui'pan'guan	崔判官	1
 cui'pei'jun	崔培军	1
 cui'pei'yi	崔佩仪	1
 cui'pi'da'chang	脆皮大肠	1
+cui'pi'da'xue'sheng	脆皮大学生	1
 cui'pi'dan'gao	脆皮蛋糕	1
 cui'pi'de'e'meng	脆皮的噩梦	1
 cui'pi'de'ke'xing	脆皮的克星	1
@@ -221006,6 +221025,7 @@ cun'tuo'pin	村脱贫	1
 cun'tuo'ren	存托人	1
 cun'wai	村外	1
 cun'wai'ji'jing	村外即景	1
+cun'wan	村晚	1
 cun'wang'an'wei	存亡安危	1
 cun'wang'bu'ke'zhi	存亡不可知	1
 cun'wang'huo'fu	存亡祸福	1
@@ -239345,6 +239365,7 @@ da'tong'zong'bing	大同总兵	1
 da'tong'zui'hou'yi'gong'li	打通最后一公里	1
 da'tou	大頭	1
 da'tou	打头	1
+da'tou	打投	1
 da'tou	打頭	1
 da'tou	搭头	1
 da'tou'an'de'lie'du'fu'yu	大头安德烈杜父鱼	1
@@ -243754,6 +243775,7 @@ da'yuan'ying'zi	大原樱子	1
 da'yuan'ze	大原则	1
 da'yuan'zhen	大源镇	1
 da'yuan'zhong	大冤种	1
+da'yuan'zhong	大怨种	1
 da'yuan'zhong'a	大冤种啊	1
 da'yuan'zhuo	大圆桌	1
 da'yuan'zi	大园子	1
@@ -247345,6 +247367,7 @@ dai'jian'zhong'yao	代煎中药	1
 dai'jiang'cao'tang	带江草堂	1
 dai'jiang'you	带酱油	1
 dai'jiao	代缴	1
+dai'jiao	带教	1
 dai'jiao'ban	带搅拌	1
 dai'jiao'fei	代缴费	1
 dai'jiao'gong'ji'jin	代缴公积金	1
@@ -253140,6 +253163,7 @@ dan'mu'zhi'ye	旦暮之业	1
 dan'mu'zhong	弹幕中	1
 dan'mu'zhu'she'ye	胆木注射液	1
 dan'na	丹娜	1
+dan'na	丹拿	1
 dan'na	丹纳	1
 dan'na	但那	1
 dan'na'chu'lai	单拿出来	1
@@ -277967,6 +277991,7 @@ di'fang'zhi'yi	地方之一	1
 di'fang'zhong	地方种	1
 di'fang'zhu	地方猪	1
 di'fang'zhu'yi	地方主義	1
+di'fang'zhuan'xiang	地方专项	1
 di'fang'zhuan'xiang'ji'hua	地方专项计划	1
 di'fang'zi'chan	地方资产	1
 di'fang'zi'zhi'shi'xing'tiao'li	地方自治试行条例	1
@@ -280205,6 +280230,7 @@ di'mu'jing	地母经	1
 di'mu'shen	地母神	1
 di'mu'yan'die	睇暮眼蝶	1
 di'mu'you'zi	笛木优子	1
+di'na	低钠	1
 di'na	狄娜	1
 di'na	蒂娜	1
 di'na	迪纳	1
@@ -289025,6 +289051,7 @@ dian'ce'liang	点测量	1
 dian'ceng	垫层	1
 dian'ceng'shi'gong	垫层施工	1
 dian'cha	滇茶	1
+dian'cha	点差	1
 dian'cha'ban	电插板	1
 dian'cha'hu	电茶壶	1
 dian'cha'lu	电茶炉	1
@@ -289356,6 +289383,7 @@ dian'chi'zu	電池組	1
 dian'chi'zu'jian	电池组件	1
 dian'chi'zu'lin	电池租赁	1
 dian'chi'zu'rong'liang	电池组容量	1
+dian'chi'zu'yong	电池租用	1
 dian'chi'zu'zhuang	电池组装	1
 dian'chi'zuo	电池座	1
 dian'chong	電衝	1
@@ -291697,6 +291725,7 @@ dian'ji'zhe'li	点击这里	1
 dian'ji'zhe'li'a	点击这里啊	1
 dian'ji'zhen'dong	电机振动	1
 dian'ji'zhen'dong'gei'liao'ji	电机振动给料机	1
+dian'ji'zhi'bao	电机质保	1
 dian'ji'zhi'da	点击直达	1
 dian'ji'zhi'fu	点击支付	1
 dian'ji'zhi'liang	电机质量	1
@@ -292196,6 +292225,7 @@ dian'kong'xi'tong	电控系统	1
 dian'kong'xiang	电控箱	1
 dian'kong'ye'ya	电控液压	1
 dian'kong'zhi	点控制	1
+dian'kong'zhi'bao	电控质保	1
 dian'kong'zhuang'zhi	电控装置	1
 dian'kou	店口	1
 dian'kou'jiao'huan'ji	电口交换机	1
@@ -299407,6 +299437,7 @@ diao'du'zhong'xin	调度中心	1
 diao'du'zi'jin	调度资金	1
 diao'du'zi'yuan	调度资源	1
 diao'du'zuo'ye	调度作业	1
+diao'duan	掉段	1
 diao'duan'wei	掉段位	1
 diao'dui	掉隊	1
 diao'dui	調隊	1
@@ -300466,6 +300497,7 @@ diao'xing	調性	1
 diao'xing'diao'ying	吊形吊影	1
 diao'xing'diao'ying	吊形弔影	1
 diao'xiu	調休	1
+diao'xiu'dan	调休单	1
 diao'xiu'jia	调休假	1
 diao'xu	调序	1
 diao'xu'chi	调蓄池	1
@@ -302061,6 +302093,7 @@ ding'dian'tou'fang	定点投放	1
 ding'dian'tou'lan	定点投篮	1
 ding'dian'tou'she	定点投射	1
 ding'dian'tou'shou	定点投手	1
+ding'dian'tou'wei	定点投喂	1
 ding'dian'tu'zai	定点屠宰	1
 ding'dian'tu'zai'chang	定点屠宰场	1
 ding'dian'wei'xiu	定点维修	1
@@ -303948,6 +303981,7 @@ ding'wei'cheng'shi	定位城市	1
 ding'wei'chi'cun	定位尺寸	1
 ding'wei'ci	定位词	1
 ding'wei'cuo'wu	定位错误	1
+ding'wei'da'ka	定位打卡	1
 ding'wei'dan	定位胆	1
 ding'wei'dan'ma	定位胆码	1
 ding'wei'dao	定位到	1
@@ -323605,6 +323639,7 @@ duan'bu'zhu	端不住	1
 duan'cai'xin	短彩信	1
 duan'cang	短舱	1
 duan'cao'chu'gen	断草除根	1
+duan'ce	端侧	1
 duan'ceng	斷層	1
 duan'ceng'di'yi	断层第一	1
 duan'ceng'di'zhen	断层地震	1
@@ -324167,6 +324202,7 @@ duan'jian'zhong'zhu	断剑重铸	1
 duan'jian'zhong'zhu'zhi'ri	断剑重铸之日	1
 duan'jiang'jun	段将军	1
 duan'jiang'peng	段江鹏	1
+duan'jiao	断缴	1
 duan'jiao	断脚	1
 duan'jiao	斷交	1
 duan'jiao	斷腳	1
@@ -325274,6 +325310,7 @@ duan'tan'chang'xu	短叹长吁	1
 duan'tan'huang	短弹簧	1
 duan'tan'zhang'jie	短叹长嗟	1
 duan'tan'zhang'xu	短嘆長吁	1
+duan'tang	断糖	1
 duan'tang'fa	短烫发	1
 duan'ti'bei'qiu	短体北鳅	1
 duan'ti'fu'qiu	短体副鳅	1
@@ -339105,6 +339142,7 @@ er'ban'ye	二半夜	1
 er'ban'zhi	二班制	1
 er'bao	二包	1
 er'bao	二堡	1
+er'bao	儿保	1
 er'bao'chu'sheng	二宝出生	1
 er'bao'chu'sheng'hou	二宝出生后	1
 er'bao'han	二保焊	1
@@ -361091,6 +361129,7 @@ fan'wei'bu'xiao	范围不小	1
 fan'wei'cha'xun	范围查询	1
 fan'wei'chen	樊未晨	1
 fan'wei'da	范围大	1
+fan'wei'da'ka	范围打卡	1
 fan'wei'da'xiao	范围大小	1
 fan'wei'de	範圍的	1
 fan'wei'de	范围的	1
@@ -361363,6 +361402,7 @@ fan'xiang'lian'jie	反向链接	1
 fan'xiang'liang'hao	反响良好	1
 fan'xiang'liu'dong	反向流动	1
 fan'xiang'lu	返乡路	1
+fan'xiang'lv'you	反向旅游	1
 fan'xiang'nong'min	返乡农民	1
 fan'xiang'nong'min'gong	返乡农民工	1
 fan'xiang'nong'min'gong'chuang'ye	返乡农民工创业	1
@@ -372707,6 +372747,7 @@ fang'zu'shui'dian'fei	房租水电费	1
 fang'zu'shui'ping	房租水平	1
 fang'zu'tai'gui	房租太贵	1
 fang'zu'wen'ti	房租问题	1
+fang'zu'xia'die	房租下跌	1
 fang'zu'ya'li	房租压力	1
 fang'zu'yuan'lu	方足圆颅	1
 fang'zu'yuan'lu	方足圓顱	1
@@ -395325,6 +395366,7 @@ fu'cha'shi	富察氏	1
 fu'cha'shi'jian	复查时间	1
 fu'cha'shi'juan	复查试卷	1
 fu'cha'su	茯茶素	1
+fu'cha'sui'fang	复查随访	1
 fu'cha'xue'chang'gui	复查血常规	1
 fu'cha'yan'shou	复查验收	1
 fu'cha'yi'la	富查伊拉	1
@@ -402115,6 +402157,7 @@ fu'pai'tiao'jian	复牌条件	1
 fu'pai'zhang	副排长	1
 fu'pai'zhi'yin	复牌指引	1
 fu'pai'zi	复拍子	1
+fu'pan'bao'gao	复盘报告	1
 fu'pan'bi'ji	复盘笔记	1
 fu'pan'fen'xi	复盘分析	1
 fu'pan'hou	复盘后	1
@@ -403170,6 +403213,7 @@ fu'rao'ji	复绕机	1
 fu'rao'mei'li	富饶美丽	1
 fu'rao'zhi'di	富饶之地	1
 fu'rao'zu	副绕组	1
+fu're	复热	1
 fu're'chang'huang	腹热肠慌	1
 fu're'chang'huang	腹热肠荒	1
 fu're'chang'huang	腹熱腸慌	1
@@ -406630,6 +406674,7 @@ fu'xiang'xin	拂乡心	1
 fu'xiang'xin'chun	福享新春	1
 fu'xiang'yao'ye	富祥药业	1
 fu'xiang'ying'xiang	负向影响	1
+fu'xiao	复效	1
 fu'xiao	复校	1
 fu'xiao	復校	1
 fu'xiao	拂曉	1
@@ -415003,6 +415048,7 @@ gan'de'piao'liang'a	干得漂亮啊	1
 gan'de're'huo'chao'tian	干得热火朝天	1
 gan'de'shang	赶得上	1
 gan'de'shang	趕得上	1
+gan'de'shang'ma	赶得上吗	1
 gan'de'shen'me	干的什么	1
 gan'de'shi	干的事	1
 gan'de'shi'er	干的事儿	1
@@ -415074,6 +415120,7 @@ gan'diao'yi'wan	干掉一碗	1
 gan'diao'zhe'bei	干掉这杯	1
 gan'diao'zhe'wan	干掉这碗	1
 gan'diao'zi'ji	干掉自己	1
+gan'die	干碟	1
 gan'die'gan'ma	干爹干妈	1
 gan'die'gan'niang	干爹干娘	1
 gan'die'men	干爹们	1
@@ -426410,6 +426457,7 @@ gao'hao'wei'sheng	搞好卫生	1
 gao'hao'xuan'chuan	搞好宣传	1
 gao'hao'xue'xi	搞好学习	1
 gao'hao'zheng	高皓正	1
+gao'he	高合	1
 gao'he'cai	高鹤彩	1
 gao'he'di	高和低	1
 gao'he'jin	鋯合金	1
@@ -430486,6 +430534,7 @@ gao'su'lian'jie	高速连接	1
 gao'su'lian'jie'xian	高速连接线	1
 gao'su'lian'pai	高速连拍	1
 gao'su'lie'che	高速列车	1
+gao'su'ling'hang	高速领航	1
 gao'su'liu'da'dui	高速六大队	1
 gao'su'liu'dong	高速流动	1
 gao'su'liu'lan	高速浏览	1
@@ -463235,6 +463284,7 @@ gong'xiang'qiang'zhi	共享枪支	1
 gong'xiang'qing'bao	共享情报	1
 gong'xiang'qu	共享区	1
 gong'xiang'qu'yu	共享区域	1
+gong'xiang're'dian	共享热点	1
 gong'xiang'rong'hua	共享荣华	1
 gong'xiang'rong'yao	共享荣耀	1
 gong'xiang'ruan'jian	共享软件	1
@@ -465715,6 +465765,7 @@ gong'you'zhu'fang	公有住房	1
 gong'you'zhu'zhai'zu'lin'he'tong	公有住宅租赁合同	1
 gong'you'zi'ben	公有资本	1
 gong'you'zi'chan	公有资产	1
+gong'yu	公域	1
 gong'yu	公餘	1
 gong'yu	公鱼	1
 gong'yu	共浴	1
@@ -467948,6 +467999,7 @@ gong'zuo'shun	工作顺	1
 gong'zuo'shun'chang	工作顺畅	1
 gong'zuo'shun'li	工作順利	1
 gong'zuo'shun'li	工作顺利	1
+gong'zuo'shun'li'ma	工作顺利吗	1
 gong'zuo'shun'shun'li'li	工作顺顺利利	1
 gong'zuo'shun'xin	工作顺心	1
 gong'zuo'shun'xu	工作顺序	1
@@ -468875,6 +468927,7 @@ gou'er'men	狗儿们	1
 gou'er'sao	勾二嫂	1
 gou'er'zi	狗儿子	1
 gou'fan	够烦	1
+gou'fan	狗饭	1
 gou'fan'zi	狗贩子	1
 gou'fang	購房	1
 gou'fang	购房	1
@@ -475943,6 +475996,7 @@ gu'qu'xiang	谷曲乡	1
 gu'qu'zhou'lang	顧曲周郎	1
 gu'qu'zhou'lang	顾曲周郎	1
 gu'quan	股權	1
+gu'quan	谷圈	1
 gu'quan	顧全	1
 gu'quan'bei'dong'jie	股权被冻结	1
 gu'quan'bi'li	股权比例	1
@@ -478190,6 +478244,7 @@ gu'zhang'fa'sheng	故障发生	1
 gu'zhang'fa'sheng'lv	故障发生率	1
 gu'zhang'fen'xi	故障分析	1
 gu'zhang'feng	顾长风	1
+gu'zhang'fu'pan	故障复盘	1
 gu'zhang'gao'jing	故障告警	1
 gu'zhang'ge	顾长歌	1
 gu'zhang'ge'li	故障隔离	1
@@ -482153,6 +482208,7 @@ guan'fang'xing	官方性	1
 guan'fang'xing'xiang	官方形象	1
 guan'fang'xing'zhi	官方性质	1
 guan'fang'xiu'gai	官方修改	1
+guan'fang'xu'hang	官方续航	1
 guan'fang'xu'ke	官方许可	1
 guan'fang'xuan	官方宣	1
 guan'fang'xuan'bu	官方宣佈	1
@@ -519463,13 +519519,17 @@ hai'you'san'tian	还有三天	1
 hai'you'sha	还有啥	1
 hai'you'shen'me	还有什么	1
 hai'you'shen'me	還有什麼	1
+hai'you'shen'me'an'pai	还有什么安排	1
 hai'you'shen'me'ban'fa	还有什么办法	1
+hai'you'shen'me'bian'hua	还有什么变化	1
 hai'you'shen'me'bu'gan	还有什么不敢	1
 hai'you'shen'me'fen'fu	还有什么吩咐	1
 hai'you'shen'me'hao'shuo	还有什么好说	1
 hai'you'shen'me'hao'shuo'de	还有什么好说的	1
 hai'you'shen'me'hao'tan'de	还有什么好谈的	1
 hai'you'shen'me'ji'hua	还有什么计划	1
+hai'you'shen'me'jian'yi	还有什么建议	1
+hai'you'shen'me'jin'zhan	还有什么进展	1
 hai'you'shen'me'ke'shuo	还有什么可说	1
 hai'you'shen'me'ke'shuo'de	还有什么可说的	1
 hai'you'shen'me'ke'zai'yi	还有什么可在意	1
@@ -519480,10 +519540,18 @@ hai'you'shen'me'shi	还有什么事	1
 hai'you'shen'me'shi'er	还有什么事儿	1
 hai'you'shen'me'shi'ma	还有什么事吗	1
 hai'you'shen'me'tu'jing	还有什么途径	1
+hai'you'shen'me'wen'ti	还有什么问题	1
 hai'you'shen'me'xiang'fa	还有什么想法	1
 hai'you'shen'me'xiang'fa'ma	还有什么想法吗	1
 hai'you'shen'me'xiang'shuo	还有什么想说	1
 hai'you'shen'me'xiang'shuo'de	还有什么想说的	1
+hai'you'shen'me'xiao'xi	还有什么消息	1
+hai'you'shen'me'xu'yao	还有什么需要	1
+hai'you'shen'me'yao'bu'chong	还有什么要补充	1
+hai'you'shen'me'yao'que'ren'de	还有什么要确认的	1
+hai'you'shen'me'yao'shuo'de	还有什么要说的	1
+hai'you'shen'me'yao'wen'de	还有什么要问的	1
+hai'you'shen'me'yao'zhu'yi	还有什么要注意	1
 hai'you'shen'me'yi'si	还有什么意思	1
 hai'you'shen'me'yi'yi	还有什么意义	1
 hai'you'shi	还有事	1
@@ -536505,6 +536573,7 @@ he'chun'dan	鶴鶉蛋	1
 he'chun'lin	何椿霖	1
 he'chun'mei	何春梅	1
 he'chun'qian'xian'luo	褐唇嵌线螺	1
+he'ci	核磁	1
 he'ci	賀詞	1
 he'ci	賀辭	1
 he'ci'e	褐刺蛾	1
@@ -557165,6 +557234,7 @@ hong'meng'shou'ji	鸿蒙手机	1
 hong'meng'shu	鸿蒙树	1
 hong'meng'xi'tong	鸿蒙系统	1
 hong'meng'yu'zhou	鸿蒙宇宙	1
+hong'meng'zhi'xing	鸿蒙智行	1
 hong'meng'zhi'zun	鸿蒙至尊	1
 hong'meng'zhu	鸿蒙珠	1
 hong'meng'zi'qi	鸿蒙紫气	1
@@ -565654,6 +565724,7 @@ hu'jun'tong'ling	护军统领	1
 hu'jun'xiang	胡俊翔	1
 hu'jun'zhu'fang	户均住房	1
 hu'jun'zong'zi'chan	户均总资产	1
+hu'ka	糊咖	1
 hu'kai'hu'bi	忽开忽闭	1
 hu'kai'le	壶开了	1
 hu'kai'li	胡凯莉	1
@@ -571608,6 +571679,7 @@ hua'di'zi'xian	畫地自限	1
 hua'di'zuo'yu	画地作狱	1
 hua'di'zuo'yu	畫地作獄	1
 hua'dian	樺甸	1
+hua'dian	滑点	1
 hua'dian	画店	1
 hua'dian	畫點	1
 hua'dian	花点	1
@@ -592641,6 +592713,7 @@ hui'gui'zi'wo	回归自我	1
 hui'gui'zi'you	回归自由	1
 hui'gui'zu'guo	回归祖国	1
 hui'gun	回滾	1
+hui'gun'fang'an	回滚方案	1
 hui'gun'shi'wu	回滚事务	1
 hui'guo	回國	1
 hui'guo	回过	1
@@ -598768,6 +598841,7 @@ hun'hao'po'sang	魂耗魄丧	1
 hun'hao'po'sang	魂耗魄喪	1
 hun'he	渾河	1
 hun'he'ban	混合版	1
+hun'he'ban'gong	混合办公	1
 hun'he'ban'yun	混合拌匀	1
 hun'he'bei'bao	混合背包	1
 hun'he'bi	混合比	1
@@ -602698,6 +602772,7 @@ huo'fei'huo'shou	或肥或瘦	1
 huo'fei'huo'si	或废或死	1
 huo'fei'men	或非门	1
 huo'fei'qi'chou	获匪其丑	1
+huo'fen	活粉	1
 huo'fen	火焚	1
 huo'fen	获分	1
 huo'fen'hai	霍芬海	1
@@ -612693,6 +612768,7 @@ ji'fa'zi'ji'de'qian'neng	激发自己的潜能	1
 ji'fa'zi'wo	激发自我	1
 ji'fa'zu'zhi'huo'li	激发组织活力	1
 ji'fan	几番	1
+ji'fan	季番	1
 ji'fan	幾番	1
 ji'fan	鸡贩	1
 ji'fan'chuan	机帆船	1
@@ -612898,6 +612974,7 @@ ji'fen'gui'ze	积分规则	1
 ji'fen'gui'ze	计分规则	1
 ji'fen'gui'ze	记分规则	1
 ji'fen'guo	几分过	1
+ji'fen'guo'qi	积分过期	1
 ji'fen'hong'gan'ji	鸡粪烘干机	1
 ji'fen'huan	积分换	1
 ji'fen'huan'gou	积分换购	1
@@ -620981,6 +621058,7 @@ ji'nian'zhuan'ji	纪念专辑	1
 ji'nian'zu'xian	纪念祖先	1
 ji'nian'zuo	纪念作	1
 ji'nian'zuo'pin	纪念作品	1
+ji'niang	机娘	1
 ji'niang'niang	吉娘娘	1
 ji'niao	磯鳥	1
 ji'niao'dai	集尿袋	1
@@ -627590,6 +627668,7 @@ ji'tou'yu'ci	鸡头鱼刺	1
 ji'tou'zhen	机投镇	1
 ji'tou'zi	集投资	1
 ji'tu	冀图	1
+ji'tu	极兔	1
 ji'tu	激突	1
 ji'tu	瘠土	1
 ji'tu	雞兔	1
@@ -630862,6 +630941,7 @@ ji'yi'bei'zi'de'shi'qing	记一辈子的事情	1
 ji'yi'ben	寄一本	1
 ji'yi'bi	记一笔	1
 ji'yi'biao'yan	技艺表演	1
+ji'yi'bo'che	记忆泊车	1
 ji'yi'bu'hao	记忆不好	1
 ji'yi'bu'jing	技艺不精	1
 ji'yi'cai'liao	记忆材料	1
@@ -631801,6 +631881,7 @@ ji'yuan'zi'ben	纪源资本	1
 ji'yue	几月	1
 ji'yue	幾月	1
 ji'yue	急跃	1
+ji'yue	极越	1
 ji'yue	集約	1
 ji'yue	霁月	1
 ji'yue	霽月	1
@@ -633734,6 +633815,7 @@ jia'ban'san'jun	家半三军	1
 jia'ban'shang	甲板上	1
 jia'ban'shao	加班少	1
 jia'ban'shao'yan	加半勺盐	1
+jia'ban'shen'qing	加班申请	1
 jia'ban'sheng'chan	加班生产	1
 jia'ban'shi	加班时	1
 jia'ban'shi'chang	加班时长	1
@@ -634252,6 +634334,7 @@ jia'chong'shou	甲虫兽	1
 jia'chong'zheng'jing	假充正经	1
 jia'chong'zhi'qiang	甲虫之墙	1
 jia'chong'zhi'tai	甲虫之台	1
+jia'chong'zhuang	家充桩	1
 jia'chou	家仇	1
 jia'chou	家醜	1
 jia'chou'bu'ke'wai'chuan	家醜不可外傳	1
@@ -634813,6 +634896,7 @@ jia'dian'ban	加点班	1
 jia'dian'ban	家电板	1
 jia'dian'ban'kuai	家电板块	1
 jia'dian'bo'li	家电玻璃	1
+jia'dian'bu'tie	家电补贴	1
 jia'dian'chan'pin	家电产品	1
 jia'dian'chan'ye	家电产业	1
 jia'dian'chang	家电厂	1
@@ -638238,6 +638322,7 @@ jia'li'de'zhuang'xiu	家里的装修	1
 jia'li'dian'hua	家里电话	1
 jia'li'dian'ji	家里惦记	1
 jia'li'ding'liang'zhu	家里顶梁柱	1
+jia'li'dou'hao'ma	家里都好吗	1
 jia'li'dun	家裏蹲	1
 jia'li'dun	家裡蹲	1
 jia'li'dun'da'xue	家里蹲大学	1
@@ -652302,6 +652387,7 @@ jian'jin'hua	煎金花	1
 jian'jin'jia'xi	渐进加息	1
 jian'jin'sha	奸近杀	1
 jian'jin'shi	渐进式	1
+jian'jin'shi'fang'song	渐进式放松	1
 jian'jin'shi'gai'ge	渐进式改革	1
 jian'jin'shi'jia'xi	渐进式加息	1
 jian'jin'shi'jian	监禁时间	1
@@ -661525,6 +661611,7 @@ jiang'cang'yuan	姜沧源	1
 jiang'cao'jiang'hua'chu'chu'xian	江草江花处处鲜	1
 jiang'ce'hua	姜策划	1
 jiang'ce'lve	讲策略	1
+jiang'cha	姜茶	1
 jiang'cha'da'tang	讲茶大堂	1
 jiang'cha'jia'chuan	桨叉架船	1
 jiang'cha'wu'mei'zhou	姜茶乌梅粥	1
@@ -666801,6 +666888,7 @@ jiang'zhi'zui'hou'qi'kan'kua	将知醉后岂堪夸	1
 jiang'zhi'zui'xiao	降至最小	1
 jiang'zhong	江中	1
 jiang'zhong	犟种	1
+jiang'zhong	降重	1
 jiang'zhong'cheng	讲忠诚	1
 jiang'zhong'dian	讲重点	1
 jiang'zhong'guo	讲中国	1
@@ -675972,6 +676060,7 @@ jiao'zhang'xin	脚掌心	1
 jiao'zhang'yi'duan'shi'jian	较长一段时间	1
 jiao'zhang'yi'duan'shi'jian'nei	较长一段时间内	1
 jiao'zhang'zhe'di	脚掌着地	1
+jiao'zhao	教招	1
 jiao'zhao	矯詔	1
 jiao'zhao'pian	交照片	1
 jiao'zhe	交谪	1
@@ -676277,6 +676366,7 @@ jiao'zhuo'gan	焦灼感	1
 jiao'zhuo'zhuang'tai	焦灼状态	1
 jiao'zhuo'zhuang'tai	胶着状态	1
 jiao'zi	交子	1
+jiao'zi	教资	1
 jiao'zi	窖子	1
 jiao'zi	膠子	1
 jiao'zi	藠子	1
@@ -684228,6 +684318,7 @@ jie'tan'xiang'yi	街谭巷议	1
 jie'tan'xiang'yu	街談巷語	1
 jie'tan'xiang'yu	街谈巷语	1
 jie'tan'zhi	嗟叹之	1
+jie'tang	戒糖	1
 jie'tao	解套	1
 jie'tao'ce'lve	解套策略	1
 jie'tao'fang'fa	解套方法	1
@@ -700941,6 +701032,7 @@ jin'zhan'yi	金战役	1
 jin'zhan'yin'tai	金盏银台	1
 jin'zhan'yin'tai	金盞銀臺	1
 jin'zhan'ying'xiong	近战英雄	1
+jin'zhan'zen'me'yang	进展怎么样	1
 jin'zhan'zha'ji	进站闸机	1
 jin'zhan'zhan'shi	近战战士	1
 jin'zhan'zhi'wang	近战之王	1
@@ -709439,6 +709531,7 @@ jing'nian'lei'yue	經年累月	1
 jing'nian'xiang'ji	净念相继	1
 jing'nian'zhi'hou	经年之后	1
 jing'nian'zhi'xia	京辇之下	1
+jing'niang	精酿	1
 jing'niang'hu	京娘湖	1
 jing'niang'jiu'ba	精酿酒吧	1
 jing'niang'pi'jiu'she'bei	精酿啤酒设备	1
@@ -713919,6 +714012,7 @@ jing'yao'zhui'bing	颈腰椎病	1
 jing'ye	井野	1
 jing'ye	京爷	1
 jing'ye	敬業	1
+jing'ye	竞业	1
 jing'ye	竟也	1
 jing'ye	竟夜	1
 jing'ye	茎叶	1
@@ -713928,6 +714022,7 @@ jing'ye'a	敬业啊	1
 jing'ye'ai'gang	敬业爱岗	1
 jing'ye'ai'sheng	敬业爱生	1
 jing'ye'ai'ye	敬业爱业	1
+jing'ye'bu'chang	竞业补偿	1
 jing'ye'bu'ye'hua	精液不液化	1
 jing'ye'chang'gui	精液常规	1
 jing'ye'chang'gui'jian'cha	精液常规检查	1
@@ -736346,6 +736441,7 @@ jue'yu'cuo'shi	绝育措施	1
 jue'yu'duan'xing	决狱断刑	1
 jue'yu'fa	絕育法	1
 jue'yu'fa	绝育法	1
+jue'yu'fang'gui	绝育放归	1
 jue'yu'hou	绝育后	1
 jue'yu'shou'shu	绝育手术	1
 jue'yu'shu	绝育术	1
@@ -737691,6 +737787,7 @@ jun'ren'men	军人们	1
 jun'ren'meng	军人梦	1
 jun'ren'mo'bu'ren	君仁莫不仁	1
 jun'ren'pei'ou	军人配偶	1
+jun'ren'piao	军人票	1
 jun'ren'pin'zhi	军人品质	1
 jun'ren'qi'zhi	军人气质	1
 jun'ren'qing'huai	军人情怀	1
@@ -738221,6 +738318,7 @@ jun'tai'lang	俊太郎	1
 jun'tai'shou	郡太守	1
 jun'tan	均攤	1
 jun'tan	軍毯	1
+jun'tang	菌汤	1
 jun'tang'guo	菌汤锅	1
 jun'tao'fa	军讨伐	1
 jun'tao'fa	軍討伐	1
@@ -755744,6 +755842,7 @@ kao'shi'shu	考试书	1
 kao'shi'shu'dian	考试书店	1
 kao'shi'shu'ju	考试数据	1
 kao'shi'shun'li	考试顺利	1
+kao'shi'shun'li'ma	考试顺利吗	1
 kao'shi'shun'xu	考试顺序	1
 kao'shi'shuo'ming	考试说明	1
 kao'shi'te'dian	考试特点	1
@@ -763583,6 +763682,7 @@ ke'ni'men	可你们	1
 ke'ni'men'zhi'dao	可你们知道	1
 ke'ni'ming	可匿名	1
 ke'ni'pei'er	克尼佩尔	1
+ke'ni'sai'ge	柯尼塞格	1
 ke'ni'sai'ge	柯尼赛格	1
 ke'ni'shi	可逆式	1
 ke'ni'shi'zhi'sha'ji	可逆式制砂机	1
@@ -784336,6 +784436,7 @@ kui'dian	亏电	1
 kui'dian	馈电	1
 kui'dian'shu'chu	馈电输出	1
 kui'dian'xing'shi	亏电行驶	1
+kui'dian'you'hao	馈电油耗	1
 kui'diao	亏掉	1
 kui'diao	虧掉	1
 kui'dou	魁斗	1
@@ -788137,6 +788238,7 @@ la'ti'si'te'bin'shan'hu	拉提斯特滨珊瑚	1
 la'ti'si'te'lu'jiao'shan'hu	拉提斯特鹿角珊瑚	1
 la'tiao'fu	拉条幅	1
 la'tiao'hang'ye	辣条行业	1
+la'tong	拉通	1
 la'tou	拉头	1
 la'tou'er	蜡头儿	1
 la'tou'fa	拉头发	1
@@ -792564,6 +792666,7 @@ lan'tou'bu	揽投部	1
 lan'tou'fa	蓝头发	1
 lan'tou'le	烂透了	1
 lan'tou'le'de	烂透了的	1
+lan'tu	岚图	1
 lan'tu	蓝兔	1
 lan'tu	藍圖	1
 lan'tu'bian'wei'xian'shi	蓝图变为现实	1
@@ -795629,6 +795732,7 @@ lao'fa'shi'a	老法师啊	1
 lao'fa'zi	老法子	1
 lao'fan	勞煩	1
 lao'fan	捞饭	1
+lao'fan	老番	1
 lao'fan	老範	1
 lao'fan	老范	1
 lao'fan'dian	老饭店	1
@@ -825774,6 +825878,7 @@ liang'fan	两番	1
 liang'fan	量販	1
 liang'fan'chang	良繁场	1
 liang'fan'dian	量販店	1
+liang'fan'ling'shi	量贩零食	1
 liang'fan'zhuang	量贩装	1
 liang'fan'zi	粮贩子	1
 liang'fang	两房	1
@@ -836182,6 +836287,7 @@ lie'yan'zhong	烈焰中	1
 lie'yang'dou'luo	烈阳斗罗	1
 lie'yang'tian'dao	烈阳天道	1
 lie'yang'xing	烈阳星	1
+lie'yao	劣药	1
 lie'yao'ji	猎妖记	1
 lie'yao'lu'sha	烈咬陆鲨	1
 lie'ye'jin'cai	裂叶堇菜	1
@@ -842086,6 +842192,7 @@ ling'pai'men	令牌们	1
 ling'pai'zong'xian	令牌总线	1
 ling'pai'zong'xian'wang	令牌总线网	1
 ling'pan'gao'zhi	另攀高枝	1
+ling'pao	零跑	1
 ling'pao	領跑	1
 ling'pao'dong	零跑动	1
 ling'pao'hang'ye	领跑行业	1
@@ -844456,6 +844563,7 @@ ling'yue	令岳	1
 ling'yue'bing	领月饼	1
 ling'yue'gong'zhu	灵月宫主	1
 ling'yue'ji'ri	令月吉日	1
+ling'yue'shi'jian	另约时间	1
 ling'yue'xian'ji	凌月仙姬	1
 ling'yun	凌雲	1
 ling'yun	陵雲	1
@@ -858325,6 +858433,7 @@ lou'dou'zhuang	漏斗状	1
 lou'dou'zhuang'hua'guan	漏斗状花冠	1
 lou'dou'zi	漏斗子	1
 lou'du'qi	漏肚脐	1
+lou'fa	漏发	1
 lou'fan	婁煩	1
 lou'fang	樓房	1
 lou'fang	漏放	1
@@ -858357,6 +858466,7 @@ lou'feng'lv'xiao	漏风率小	1
 lou'feng'sheng	漏風聲	1
 lou'feng'sheng	漏风声	1
 lou'feng'zhen	娄葑镇	1
+lou'fu	漏服	1
 lou'gai	楼盖	1
 lou'gai	樓蓋	1
 lou'gan'shu'shen	鏤肝鉥腎	1
@@ -859401,6 +859511,7 @@ lu'chi'wei'xiao	露齿微笑	1
 lu'chi'xiao	露齿笑	1
 lu'chi'yi'xiao	露齿一笑	1
 lu'chong	卤虫	1
+lu'chong	陆冲	1
 lu'chong'shu	卤虫属	1
 lu'chu'bao'lu	露出暴露	1
 lu'chu'ben'lai'mian'mu	露出本来面目	1
@@ -863993,6 +864104,7 @@ luan'luan	亂亂	1
 luan'luan'de	乱乱的	1
 luan'luan'luan	乱乱乱	1
 luan'lun	亂倫	1
+luan'ma	乱马	1
 luan'ma	乱骂	1
 luan'ma	亂碼	1
 luan'ma	亂罵	1
@@ -865889,6 +866001,7 @@ luo'bo'jing'tou'shang'qing	萝卜精头上青	1
 luo'bo'keng	萝卜坑	1
 luo'bo'ku	萝卜裤	1
 luo'bo'kuai	萝卜块	1
+luo'bo'kuai'pao	萝卜快跑	1
 luo'bo'lian'guo'tang	萝卜连锅汤	1
 luo'bo'liu'su	萝卜硫素	1
 luo'bo'miao	萝卜苗	1
@@ -866268,6 +866381,7 @@ luo'di'piao'chuang	落地飘窗	1
 luo'di'qi	落地期	1
 luo'di'qi'shi'ying'xiong'tan	落第骑士英雄谭	1
 luo'di'qian	落地前	1
+luo'di'qian'guo'jia	落地签国家	1
 luo'di'qian'zheng	落地签证	1
 luo'di'qing'kai'shou'ji	落地请开手机	1
 luo'di'qing'kuang	落地情况	1
@@ -866697,6 +866811,7 @@ luo'hu'cheng'shi	落户城市	1
 luo'hu'di	落户地	1
 luo'hu'di'dian	落户地点	1
 luo'hu'di'zhi	落户地址	1
+luo'hu'fang	落户房	1
 luo'hu'fang'shi	落户方式	1
 luo'hu'fen'ju	罗湖分局	1
 luo'hu'guang'zhou	落户广州	1
@@ -875380,6 +875495,7 @@ ma'ke'jin	马克金	1
 ma'ke'la'si	玛克拉丝	1
 ma'ke'lai'lai	玛克莱莱	1
 ma'ke'lai'lai	马克莱莱	1
+ma'ke'lai'wen'sen	马克莱文森	1
 ma'ke'li	马克里	1
 ma'ke'long'zheng'fu	马克龙政府	1
 ma'ke'long'zhi	马克隆值	1
@@ -876851,6 +876967,7 @@ ma'nuo'yi'luo'wei'qi	马诺伊洛维奇	1
 ma'nv	孖女	1
 ma'nv'ren	骂女人	1
 ma'nv'shi	马女士	1
+ma'pai	马牌	1
 ma'pai'chuan'ren	马派传人	1
 ma'pai'cun	马排村	1
 ma'pai'lun'tai	马牌轮胎	1
@@ -882662,6 +882779,7 @@ man'bing'fang'zhi	慢病防治	1
 man'bing'guan'li	慢病管理	1
 man'bing'guan'li'fu'wu	慢病管理服务	1
 man'bing'huan'zhe	慢病患者	1
+man'bing'men'zhen	慢病门诊	1
 man'bing'ren'qun	慢病人群	1
 man'bing'yong'yao	慢病用药	1
 man'bo	慢波	1
@@ -886284,6 +886402,7 @@ mang'nong'huo	忙农活	1
 mang'nv	盲女	1
 mang'pao'yu'dai	蟒袍玉带	1
 mang'pao'yu'dai	蟒袍玉帶	1
+mang'ping	盲评	1
 mang'po	忙迫	1
 mang'pu'xiang	芒普乡	1
 mang'qi	盲棋	1
@@ -895167,6 +895286,7 @@ mei'jing'zao'xing	美京造型	1
 mei'jing'zhe	没惊着	1
 mei'jing'zheng'li	没竞争力	1
 mei'jing'zhi'wu	美景之屋	1
+mei'jiu	梅酒	1
 mei'jiu	沒就	1
 mei'jiu	沒救	1
 mei'jiu	沒酒	1
@@ -912464,6 +912584,7 @@ mian'dui'mian'fu'wu	面对面服务	1
 mian'dui'mian'gou'tong	面对面沟通	1
 mian'dui'mian'hu'dong	面对面互动	1
 mian'dui'mian'huo'dong	面对面活动	1
+mian'dui'mian'jian'qun	面对面建群	1
 mian'dui'mian'jiang'jie	面对面讲解	1
 mian'dui'mian'jiao'liu	面对面交流	1
 mian'dui'mian'jiao'tan	面对面交谈	1
@@ -913892,6 +914013,7 @@ mian'kuo	面阔	1
 mian'kuo'kou'fang	面阔口方	1
 mian'kuo'san'jian	面阔三间	1
 mian'la	免啦	1
+mian'la	免辣	1
 mian'la'mian'la	免啦免啦	1
 mian'lan	棉蘭	1
 mian'lan'lao	棉兰老	1
@@ -914671,6 +914793,7 @@ mian'shi'yao'qing	面试邀请	1
 mian'shi'yao'qiu	面试要求	1
 mian'shi'yao'yue	面试邀约	1
 mian'shi'ying'yu	面试英语	1
+mian'shi'zen'me'yang	面试怎么样	1
 mian'shi'zhe	面试者	1
 mian'shi'zhen'ti	面试真题	1
 mian'shi'zhi'dao	面试指导	1
@@ -919828,6 +919951,7 @@ ming'chang	明畅	1
 ming'chang	鸣唱	1
 ming'chang'cheng	明长城	1
 ming'chang'jing	名场景	1
+ming'chao	鸣潮	1
 ming'chao'an'feng	明嘲暗讽	1
 ming'chao'bai'jia'zi	明朝败家子	1
 ming'chao'ben	明抄本	1
@@ -920312,6 +920436,7 @@ ming'ge'shou	名歌手	1
 ming'ge'xing	名歌星	1
 ming'ge'zhi'zhong	命格之中	1
 ming'gen'er	命根儿	1
+ming'geng	名梗	1
 ming'gong	命宫	1
 ming'gong	命宮	1
 ming'gong'da'bi	名公大笔	1
@@ -957157,6 +957282,7 @@ neng'xiang'xin'ma	能相信吗	1
 neng'xiang'yu	能相遇	1
 neng'xiao'bi	能效比	1
 neng'xiao'bi'gao	能效比高	1
+neng'xiao'biao'shi	能效标识	1
 neng'xiao'biao'xian	能效表现	1
 neng'xiao'biao'zhi	能效标志	1
 neng'xiao'biao'zhun	能效标准	1
@@ -960593,6 +960719,7 @@ ni'die	你爹	1
 ni'die'die	你爹爹	1
 ni'die'ma	你爹妈	1
 ni'die'niang	你爹娘	1
+ni'ding	你定	1
 ni'ding	擬定	1
 ni'ding	擬訂	1
 ni'ding	泥丁	1
@@ -969726,6 +969853,7 @@ nian'fa'bing	年发病	1
 nian'fa'dian'liang	年发电量	1
 nian'fa'liang	年伐量	1
 nian'fa'zhan	年发展	1
+nian'fan	年番	1
 nian'fan	年飯	1
 nian'fan	年饭	1
 nian'fang	年方	1
@@ -972205,6 +972333,7 @@ niao'de'yu'mao	鸟的羽毛	1
 niao'deng'dai	尿等待	1
 niao'di'bai	尿滴白	1
 niao'di'li	尿滴沥	1
+niao'dian	尿垫	1
 niao'dian	尿碘	1
 niao'dian	鳥店	1
 niao'dian	鸟店	1
@@ -988770,6 +988899,7 @@ pai'gan'du	排肝毒	1
 pai'gan'jing	排干净	1
 pai'gao'shou	派高手	1
 pai'ge	拍个	1
+pai'ge	拍嗝	1
 pai'ge'bian	排个便	1
 pai'ge'dui	排个队	1
 pai'ge'ming	排个名	1
@@ -989507,6 +989637,7 @@ pai'niu'zai'ku	牌牛仔裤	1
 pai'nong	排脓	1
 pai'nv'tong'xue	拍女同学	1
 pai'pai	拍拍	1
+pai'pai	拍牌	1
 pai'pai	排排	1
 pai'pai	牌牌	1
 pai'pai'bei	拍拍背	1
@@ -989619,6 +989750,7 @@ pai'qi'liang	排气量	1
 pai'qi'liang	排氣量	1
 pai'qi'men	排气门	1
 pai'qi'men'da	排气门大	1
+pai'qi'ping'shen	排期评审	1
 pai'qi'qi'guan	排气歧管	1
 pai'qi'she'ji	排气设计	1
 pai'qi'sheng	排气声	1
@@ -1011910,6 +1012042,7 @@ ping'tai'qian'yi	平台迁移	1
 ping'tai'qian'yue	平台签约	1
 ping'tai'qu'dao	平台渠道	1
 ping'tai'qu'dong	平台驱动	1
+ping'tai'quan	平台券	1
 ping'tai're	平台热	1
 ping'tai'ren	平台人	1
 ping'tai'ren'wu	平台任务	1
@@ -1059372,6 +1059505,7 @@ qing'hui'yuan	清晖园	1
 qing'hui'yuan	轻会员	1
 qing'hui'zhou'qi	清灰周期	1
 qing'hui'zhuang'zhi	清灰装置	1
+qing'hun	轻混	1
 qing'hun'ban	轻混版	1
 qing'hun'dong	轻混动	1
 qing'hun'dong'li	轻混动力	1
@@ -1066314,6 +1066448,7 @@ qing'xu'qiang'lie	情绪强烈	1
 qing'xu'qing'gan	情绪情感	1
 qing'xu'qu'dong	情绪驱动	1
 qing'xu're	清虚热	1
+qing'xu'ri'ji	情绪日记	1
 qing'xu'rong'yi'bo'dong	情绪容易波动	1
 qing'xu'rong'yi'ji'dong	情绪容易激动	1
 qing'xu'rong'yi'shi'kong	情绪容易失控	1
@@ -1078253,6 +1078388,7 @@ quan'cai'xian'shi'ping	全彩显示屏	1
 quan'cai'xiao'hui	辁才小慧	1
 quan'cai'yin'shua	全彩印刷	1
 quan'cai'zhong	全猜中	1
+quan'can	全残	1
 quan'can	拳参	1
 quan'cang	全仓	1
 quan'cang'mai'ru	全仓买入	1
@@ -1081364,6 +1081500,7 @@ quan'liang	圈樑	1
 quan'liang'bao	全量包	1
 quan'liang'bei'fen	全量备份	1
 quan'liang'cheng	全量程	1
+quan'liang'fa'bu	全量发布	1
 quan'liang'geng'xin	全量更新	1
 quan'liang'shang'xian	全量上线	1
 quan'liang'shu'ju	全量数据	1
@@ -1089644,6 +1089781,7 @@ qun'sheng'huo	群生活	1
 qun'shi	群石	1
 qun'shi'pin	群视频	1
 qun'shi'wan'guo'jie	群尸玩过界	1
+qun'shou'kuan	群收款	1
 qun'shu	群书	1
 qun'shu'zhi'yao	群书治要	1
 qun'si'qun'shang	群死群伤	1
@@ -1106640,6 +1106778,7 @@ ren'zhi'zhi'neng	认知智能	1
 ren'zhi'zhi'wai	认知之外	1
 ren'zhi'zhi'wai'de	认知之外的	1
 ren'zhi'zhong	人之中	1
+ren'zhi'zhong'gou	认知重构	1
 ren'zhi'zhong'nian	人至中年	1
 ren'zhi'zhou	任知州	1
 ren'zhi'zhuang'tai	认知状态	1
@@ -1124421,6 +1124560,7 @@ sai'shi'jie'shao	赛事介绍	1
 sai'shi'jie'shu	赛事结束	1
 sai'shi'jie'shu'hou	赛事结束后	1
 sai'shi'jing'cai	赛事竞猜	1
+sai'shi'jing'ji	赛事经济	1
 sai'shi'jing'yan	赛事经验	1
 sai'shi'ju'ban	赛事举办	1
 sai'shi'lei'xing	赛事类型	1
@@ -1126374,6 +1126514,7 @@ san'dian'yi'shou	三电一兽	1
 san'dian'yi'xian	三点一线	1
 san'dian'yi'xian'de'sheng'huo	三点一线的生活	1
 san'dian'yuan'yin	三点原因	1
+san'dian'zhi'bao	三电质保	1
 san'dian'zhi'cheng	三点支撑	1
 san'dian'zhong	三点钟	1
 san'dian'zhong	三點鐘	1
@@ -1136648,6 +1136789,7 @@ san'zhou'wen'ding'qi	三轴稳定器	1
 san'zhou'xiang'zhi'wu	三轴向织物	1
 san'zhou'ye	三昼夜	1
 san'zhou'yuan'xing'chong	三帚圆星虫	1
+san'zhu	三助	1
 san'zhu	三株	1
 san'zhu	三猪	1
 san'zhu'cun	三朱村	1
@@ -1156316,6 +1156458,7 @@ shang'xian'liang	上险量	1
 shang'xian'lu	上线路	1
 shang'xian'lv	上线率	1
 shang'xian'man'ji	上线满级	1
+shang'xian'ping'shen	上线评审	1
 shang'xian'qi'jian	上线期间	1
 shang'xian'qian	上线前	1
 shang'xian'ren'shu	上线人数	1
@@ -1159077,6 +1159220,7 @@ shao'hou	稍侯	1
 shao'hou	稍後	1
 shao'hou'du	稍后读	1
 shao'hou'gong'bu	稍后公布	1
+shao'hou'hui'fu	稍后回复	1
 shao'hou'hui'lai	稍后回来	1
 shao'hou'pian'ke	稍候片刻	1
 shao'hou'yi'pang	稍候一旁	1
@@ -1174009,6 +1174153,7 @@ shen'me'shi'hou'chi'fan	什么时候吃饭	1
 shen'me'shi'hou'chu	什么时候出	1
 shen'me'shi'hou'chu'cheng'ji	什么时候出成绩	1
 shen'me'shi'hou'chu'fa	什么时候出发	1
+shen'me'shi'hou'chu'jie'guo	什么时候出结果	1
 shen'me'shi'hou'chu'lai	什么时候出来	1
 shen'me'shi'hou'chu'xian	什么时候出现	1
 shen'me'shi'hou'da	什么时候打	1
@@ -1176519,6 +1176664,7 @@ shen'qu'mian'shi	審曲面勢	1
 shen'qu'mian'yi	審曲面埶	1
 shen'qu'pang'da	身躯庞大	1
 shen'qu'yi'zhen	身躯一震	1
+shen'quan	神券	1
 shen'quan	神權	1
 shen'quan'jie	神券节	1
 shen'quan'qi	沈佺期	1
@@ -1190111,6 +1190257,7 @@ sheng'te'ji'jiao'shi	省特级教师	1
 sheng'te'luo'pei	圣特罗佩	1
 sheng'te'se	省特色	1
 sheng'teng	升騰	1
+sheng'teng	昇腾	1
 sheng'teng'er'qi	升腾而起	1
 sheng'ti	繩梯	1
 sheng'ti	聖體	1
@@ -1231270,6 +1231417,7 @@ shou'fa'jian'dan	手法简单	1
 shou'fa'jian'xiang	收发件箱	1
 shou'fa'jiao'xue	手法教学	1
 shou'fa'jin	首发仅	1
+shou'fa'jing'ji	首发经济	1
 shou'fa'jing'ying	守法经营	1
 shou'fa'ju	手法局	1
 shou'fa'kong'wei	首发控卫	1
@@ -1244752,6 +1244900,7 @@ shu'qi'shi'xi	暑期实习	1
 shu'qi'shi'xi'sheng	暑期实习生	1
 shu'qi'shi'yan	舒淇饰演	1
 shu'qi'te'hui	暑期特惠	1
+shu'qi'tuo'guan	暑期托管	1
 shu'qi'wang	书旗网	1
 shu'qi'xia'ling'ying	暑期夏令营	1
 shu'qi'xia'ling'ying'huo'dong	暑期夏令营活动	1
@@ -1247833,6 +1247982,7 @@ shu'zhi'bu'jin	数之不尽	1
 shu'zhi'bu'wei'ling	数值不为零	1
 shu'zhi'bu'xiang'bian'ting'ku	孰知不向边庭苦	1
 shu'zhi'cai'liao	树脂材料	1
+shu'zhi'cai'liao	述职材料	1
 shu'zhi'cai'zhi	树脂材质	1
 shu'zhi'ce'hua	数值策划	1
 shu'zhi'ce'ping	述职测评	1
@@ -1248612,6 +1248762,7 @@ shu'zi'mei'ti'yi'shu'zhuan'ye	数字媒体艺术专业	1
 shu'zi'mei'ti'ying'yong'ji'shu	数字媒体应用技术	1
 shu'zi'mei'ti'zhuan'ye	数字媒体专业	1
 shu'zi'mei'yuan	数字美元	1
+shu'zi'men'dian	数字门店	1
 shu'zi'mi	数字谜	1
 shu'zi'mi'ma	数字密码	1
 shu'zi'mi'yu	数字谜语	1
@@ -1250412,6 +1250563,7 @@ shuang'bai'xing'dong	双百行动	1
 shuang'bai'yi	双百亿	1
 shuang'bai'yi'bu'tie	双百亿补贴	1
 shuang'bai'zhi	双败制	1
+shuang'ban	双板	1
 shuang'ban'ben	双版本	1
 shuang'ban'hua'xue	双板滑雪	1
 shuang'ban'xi'mang'ji'ying	双斑膝芒寄蝇	1
@@ -1261236,6 +1261388,7 @@ shun'li'kai'xue	顺利开学	1
 shun'li'kai'zhan	顺利开展	1
 shun'li'kai'zhang	顺利开张	1
 shun'li'kang'fu	顺利康复	1
+shun'li'ma	顺利吗	1
 shun'li'ping'an	顺利平安	1
 shun'li'qian'yue	顺利签约	1
 shun'li'ru'jing	顺利入境	1
@@ -1262567,6 +1262720,7 @@ shuo'kai	说开	1
 shuo'kai'le	说开了	1
 shuo'kang'xi	说康熙	1
 shuo'ke	說客	1
+shuo'ke	说课	1
 shuo'ke'ai	说可爱	1
 shuo'ke'bi'sai	说课比赛	1
 shuo'ke'gao	说课稿	1
@@ -1272838,6 +1272992,7 @@ si'ti'sheng	四提升	1
 si'tian	四天	1
 si'tian'ban	四天半	1
 si'tian'de'shi'jian	四天的时间	1
+si'tian'gong'zuo'zhi	四天工作制	1
 si'tian'hou	四天后	1
 si'tian'jia	四天假	1
 si'tian'jian	司天监	1
@@ -1276982,6 +1277137,7 @@ song'huo'yuan	送货员	1
 song'huo'zheng'ming	送货证明	1
 song'huo'zui'kuai	送货最快	1
 song'ji	松雞	1
+song'ji	送机	1
 song'ji	送機	1
 song'ji'dan	送鸡蛋	1
 song'ji'fen	送积分	1
@@ -1278685,6 +1278841,7 @@ song'zhu'ren	宋主任	1
 song'zhu'rou	送猪肉	1
 song'zhu'xun	宋株熏	1
 song'zhu'xun	宋株薰	1
+song'zhuan	送转	1
 song'zhuan'bi'li	送转比例	1
 song'zhuan'gu	送转股	1
 song'zhuan'tian'quan	送转填权	1
@@ -1283397,6 +1283554,7 @@ suan'li'hai'ma	算厉害吗	1
 suan'li'ji'chu'she'shi	算力基础设施	1
 suan'li'lai	算力来	1
 suan'li'ping'tai	算力平台	1
+suan'li'quan	算力券	1
 suan'li'ti'sheng	算力提升	1
 suan'li'wa'kuang	算力挖矿	1
 suan'li'zhan	算力战	1
@@ -1284251,6 +1284409,7 @@ sui'chao'tu	岁朝图	1
 sui'chao'yu'gao'ju'li'de'zhan'zheng	隋朝与高句丽的战争	1
 sui'che	随车	1
 sui'che	隨車	1
+sui'che'chong	随车充	1
 sui'che'dian'hua	随车电话	1
 sui'che'diao	随车吊	1
 sui'che'diao'chang'jia	随车吊厂家	1
@@ -1293733,6 +1293892,7 @@ ta'ti'wo'zhuang	他踢我撞	1
 ta'ti'yi'ge	他提一个	1
 ta'tian'mo'dao'ge'zi'yun	踏天磨刀割紫云	1
 ta'ting	他听	1
+ta'ting	他汀	1
 ta'ting	她听	1
 ta'ting'bu'dong	她听不懂	1
 ta'ting'dao	他听到	1
@@ -1297511,6 +1297671,7 @@ tai'ku'bi	太苦逼	1
 tai'ku'bi'le	太苦逼了	1
 tai'ku'la	太苦啦	1
 tai'ku'la	太酷啦	1
+tai'ku'la	泰裤辣	1
 tai'ku'le	太苦了	1
 tai'ku'le	太酷了	1
 tai'ku'le'ba	太苦了吧	1
@@ -1304550,6 +1304711,7 @@ tan'xin	探信	1
 tan'xin	潭心	1
 tan'xin	談心	1
 tan'xin	譚鑫	1
+tan'xin	谈薪	1
 tan'xin	谭鑫	1
 tan'xin	貪心	1
 tan'xin'bu'zu	貪心不足	1
@@ -1312737,6 +1312899,7 @@ te'shu'cai'liao'zhi'cheng	特殊材料制成	1
 te'shu'cai'neng	特殊才能	1
 te'shu'cai'yi	特殊才艺	1
 te'shu'cai'zhi	特殊材质	1
+te'shu'can	特殊餐	1
 te'shu'cao'zuo	特殊操作	1
 te'shu'ce'shi	特殊测试	1
 te'shu'chan'pin	特殊产品	1
@@ -1313591,6 +1313754,7 @@ te'xu'dian	特许店	1
 te'xu'fu'wu	特需服务	1
 te'xu'gong'ren'kuai'ji'shi	特许公认会计师	1
 te'xu'gong'ren'kuai'ji'shi'gong'hui	特许公认会计师公会	1
+te'xu'hao	特需号	1
 te'xu'jia'meng	特许加盟	1
 te'xu'jia'meng'dian	特许加盟店	1
 te'xu'jia'meng'zhan	特许加盟展	1
@@ -1313936,6 +1314100,7 @@ te'zhong'bian'ya'qi	特种变压器	1
 te'zhong'bing	特種兵	1
 te'zhong'bing'bu'dui	特种兵部队	1
 te'zhong'bing'gui'lai	特种兵归来	1
+te'zhong'bing'lv'you	特种兵旅游	1
 te'zhong'bing'men	特种兵们	1
 te'zhong'bing'shi'lv'you	特种兵式旅游	1
 te'zhong'bing'ti'cai	特种兵题材	1
@@ -1315538,6 +1315703,7 @@ ti'er	蹄儿	1
 ti'er'bi'ci	提尔比茨	1
 ti'er'chao'xi	蹄儿朝西	1
 ti'er'pi'ci	提尔皮茨	1
+ti'er'po'tai	替尔泊肽	1
 ti'er'shi	提爾市	1
 ti'er'si	提尔斯	1
 ti'er'zhi'shou	提尔之手	1
@@ -1333980,6 +1334146,7 @@ tie'pian'tan'dian	贴片钽电	1
 tie'pian'tan'dian'rong	贴片钽电容	1
 tie'pian'tao'ci'dian'rong	贴片陶瓷电容	1
 tie'pian'yuan'jian	贴片元件	1
+tie'piao	贴票	1
 tie'piao	鐵票	1
 tie'ping	貼平	1
 tie'ping	贴平	1
@@ -1336490,6 +1336657,7 @@ ting'niu'bi'de	听牛逼的	1
 ting'nong	挺浓	1
 ting'nong'de	挺浓的	1
 ting'nu'li	挺努力	1
+ting'nuan	停暖	1
 ting'nuan	挺暖	1
 ting'nuan'de	挺暖的	1
 ting'nuan'hou	停暖后	1
@@ -1336537,6 +1336705,7 @@ ting'ping'xiang	汀坪乡	1
 ting'pu'bian	挺普遍	1
 ting'pu'pai	挺朴派	1
 ting'pu'tong	挺普通	1
+ting'qi	停气	1
 ting'qi	挺起	1
 ting'qi	町畦	1
 ting'qi	聽起	1
@@ -1358690,6 +1358859,7 @@ tui'shu	退書	1
 tui'shui	退稅	1
 tui'shui'ban'li	退税办理	1
 tui'shui'dan	退税单	1
+tui'shui'dian	退税点	1
 tui'shui'e	退税额	1
 tui'shui'fu'wu	退税服务	1
 tui'shui'jin'e	退税金额	1
@@ -1392606,6 +1392776,7 @@ wei'ma	伪麻	1
 wei'ma	位码	1
 wei'ma	偽麻	1
 wei'ma	喂马	1
+wei'ma	威马	1
 wei'ma	微麻	1
 wei'ma	魏瑪	1
 wei'ma'de'bu'wu	未麻的部屋	1
@@ -1393437,6 +1393608,7 @@ wei'ou'zhi'si	围殴致死	1
 wei'pa'ke'xin'qiao'jia	伪帕克新锹甲	1
 wei'pa'ta'wei	维帕他韦	1
 wei'pai	尾牌	1
+wei'pai	魏牌	1
 wei'pai'dai'biao	委派代表	1
 wei'pai'dao	委派到	1
 wei'pai'dong'shi	委派董事	1
@@ -1398243,6 +1398415,7 @@ wei'xing'tian'xian	卫星天线	1
 wei'xing'tian'xian'an'zhuang	卫星天线安装	1
 wei'xing'ting	卫星厅	1
 wei'xing'tong'bu'dian'ji	微型同步电机	1
+wei'xing'tong'hua	卫星通话	1
 wei'xing'tong'xin	卫星通信	1
 wei'xing'tong'xin	衛星通信	1
 wei'xing'tong'xin'guang'bo'dian'shi	卫星通信广播电视	1
@@ -1411520,6 +1411693,7 @@ wo'de'xiang'fa	我的想法	1
 wo'de'xiang'lian	我的项链	1
 wo'de'xiang'lian'liang'qian'duo	我的项链两千多	1
 wo'de'xiang'si	我的相思	1
+wo'de'xiang'xiang	我得想想	1
 wo'de'xiang'xiang	我的想象	1
 wo'de'xiang'zi	我的箱子	1
 wo'de'xiao'bao'bei	我的小宝贝	1
@@ -1412015,6 +1412189,7 @@ wo'dou'xiang'ni'le	我都想你了	1
 wo'dou'xiang'xiao	我都想笑	1
 wo'dou'xiang'xiao'le	我都想笑了	1
 wo'dou'xin	我都信	1
+wo'dou'xing	我都行	1
 wo'dou'yao	我都要	1
 wo'dou'yao'a	我都要啊	1
 wo'dou'yi'ge'yue	我都一个月	1
@@ -1412388,6 +1412563,7 @@ wo'gang'zhi'dao'ya	我刚知道呀	1
 wo'gao	我告	1
 wo'gao	我搞	1
 wo'gao'de'gui	我搞的鬼	1
+wo'gao'ding	我搞定	1
 wo'gao'gui	我高贵	1
 wo'gao'kao'wan	我高考完	1
 wo'gao'ni	我告你	1
@@ -1413287,6 +1413463,7 @@ wo'hui'tiao	我会跳	1
 wo'hui'ting'hua	我会听话	1
 wo'hui'tong'zhi'ni	我会通知你	1
 wo'hui'tou	我回头	1
+wo'hui'tou'da'fu'ni	我回头答复你	1
 wo'hui'tu	我会吐	1
 wo'hui'wan	我会玩	1
 wo'hui'wang'ji	我会忘记	1
@@ -1413576,6 +1413753,7 @@ wo'jin'de'quan'tou	握紧的拳头	1
 wo'jin'fang'xiang'pan	握紧方向盘	1
 wo'jin'feng	我今奉	1
 wo'jin'feng'si'jun'zhi'zhi	我今奉嗣君之旨	1
+wo'jin'kuai'hui'fu	我尽快回复	1
 wo'jin'lai	我进来	1
 wo'jin'lai'le	我进来了	1
 wo'jin'le	我进了	1
@@ -1414202,6 +1414380,7 @@ wo'lai'guo	我来过	1
 wo'lai'hui'hui	我来会会	1
 wo'lai'jiao	我来教	1
 wo'lai'jiao'ni	我来教你	1
+wo'lai'jie'jue	我来解决	1
 wo'lai'jie'ni'le	我来接你了	1
 wo'lai'jing'he'shi	我来竟何事	1
 wo'lai'jiu'hao	我来就好	1
@@ -1414216,6 +1414395,7 @@ wo'lai'le	我来了	1
 wo'lai'le'a	我来了啊	1
 wo'lai'le'o	我来了哦	1
 wo'lai'lei	我来嘞	1
+wo'lai'lian'xi	我来联系	1
 wo'lai'lou	我来喽	1
 wo'lai'mai	我来买	1
 wo'lai'mai'dan	我来买单	1
@@ -1414233,6 +1414413,7 @@ wo'lai'yang'du'shi	我来扬都市	1
 wo'lai'ye	我来也	1
 wo'lai'zhao	我来找	1
 wo'lai'zhao'ni	我来找你	1
+wo'lai'zhun'bei	我来准备	1
 wo'lai'zi	我来自	1
 wo'lai'zi'bei'jing	我来自北京	1
 wo'lai'zi'chao'zhou	我来自潮州	1
@@ -1415915,6 +1416096,7 @@ wo'ming'bai'la	我明白啦	1
 wo'ming'bai'le	我明白了	1
 wo'ming'bai'lou	我明白喽	1
 wo'ming'bai'ni	我明白你	1
+wo'ming'bai'ni'de'yi'si	我明白你的意思	1
 wo'ming'bai'ta	我明白他	1
 wo'ming'ku	我命苦	1
 wo'ming'ling	我命令	1
@@ -1416313,6 +1416495,8 @@ wo'qu'a	我去啊	1
 wo'qu'ba	我去吧	1
 wo'qu'ba	我去把	1
 wo'qu'ban	我去办	1
+wo'qu'ban'li	我去办理	1
+wo'qu'bao'xiao	我去报销	1
 wo'qu'bu'ke	我去不可	1
 wo'qu'bu'liao	我去不了	1
 wo'qu'bu'liao'le	我去不了了	1
@@ -1416323,27 +1416507,46 @@ wo'qu'chi'dao'le	我去迟到了	1
 wo'qu'chi'fan	我去吃饭	1
 wo'qu'chi'fan'la	我去吃饭啦	1
 wo'qu'chi'fan'le	我去吃饭了	1
+wo'qu'chu'chai	我去出差	1
+wo'qu'chu'li	我去处理	1
 wo'qu'da'pai	我去打牌	1
 wo'qu'de	我去的	1
 wo'qu'de'shi'hou	我去的时候	1
+wo'qu'dui'jie	我去对接	1
 wo'qu'e	我去额	1
 wo'qu'fan'fan	我去翻翻	1
+wo'qu'fan'kui	我去反馈	1
 wo'qu'gei'ni	我去给你	1
+wo'qu'gen'jin	我去跟进	1
+wo'qu'gou'tong	我去沟通	1
+wo'qu'gua'hao	我去挂号	1
 wo'qu'guang'jie	我去逛街	1
 wo'qu'guo	我去过	1
+wo'qu'he'shi	我去核实	1
+wo'qu'hui'bao	我去汇报	1
+wo'qu'jia'ban	我去加班	1
 wo'qu'jian	我去见	1
+wo'qu'jian'yi	我去建议	1
+wo'qu'jiao'fei	我去交费	1
 wo'qu'jie	我去借	1
 wo'qu'jie	我去接	1
 wo'qu'jie'ni'ba	我去接你吧	1
 wo'qu'jie'qian	我去借钱	1
 wo'qu'jie'ta	我去接他	1
+wo'qu'ju'bao	我去举报	1
+wo'qu'kai'hui	我去开会	1
 wo'qu'kan	我去看	1
+wo'qu'kan'bing	我去看病	1
 wo'qu'kan'dian'shi'le	我去看电视了	1
 wo'qu'kan'kan	我去看看	1
 wo'qu'kan'wang	我去看望	1
 wo'qu'kan'wang'le	我去看望了	1
+wo'qu'kao'shi	我去考试	1
 wo'qu'le	我去了	1
 wo'qu'lou	我去喽	1
+wo'qu'luo'shi	我去落实	1
+wo'qu'mai'yao	我去买药	1
+wo'qu'mian'shi	我去面试	1
 wo'qu'na	我去哪	1
 wo'qu'na	我去拿	1
 wo'qu'na	我去那	1
@@ -1416360,29 +1416563,44 @@ wo'qu'ni'ma'le'ge'bi	我去你妈了个逼	1
 wo'qu'ni'ma'le'ge'bi'de	我去你妈了个逼的	1
 wo'qu'nian	我去年	1
 wo'qu'nian'mai'le'ge'biao	我去年买了个表	1
+wo'qu'pai'dui	我去排队	1
+wo'qu'pei'xun	我去培训	1
+wo'qu'qing'jia	我去请假	1
+wo'qu'qing'shi	我去请示	1
+wo'qu'qu'hao	我去取号	1
+wo'qu'que'ren	我去确认	1
 wo'qu'shang'ban'le	我去上班了	1
 wo'qu'shang'ke'le	我去上课了	1
 wo'qu'shang'xue'la	我去上学啦	1
 wo'qu'shang'xue'xiao	我去上学校	1
+wo'qu'shen'qing	我去申请	1
 wo'qu'shi'shi	我去试试	1
 wo'qu'shua	我去刷	1
 wo'qu'shui'jiao'le	我去睡觉了	1
 wo'qu'si	我去死	1
+wo'qu'ti'jian	我去体检	1
+wo'qu'tou'su	我去投诉	1
 wo'qu'wan	我去玩	1
 wo'qu'wan'le	我去玩了	1
 wo'qu'wan'you'xi'le	我去玩游戏了	1
+wo'qu'wen	我去问	1
 wo'qu'xi'ge'zao	我去洗个澡	1
 wo'qu'xi'shu	我去洗漱	1
 wo'qu'xi'xi	我去洗洗	1
 wo'qu'xi'zao	我去洗澡	1
 wo'qu'xi'zao'le	我去洗澡了	1
 wo'qu'xia	我去下	1
+wo'qu'xie'tiao	我去协调	1
+wo'qu'xue'xi	我去学习	1
 wo'qu'you'xi'le	我去游戏了	1
 wo'qu'zha'xue'xiao	我去炸学校	1
 wo'qu'zhao'ni	我去找你	1
 wo'qu'zhao'ni'a	我去找你啊	1
 wo'qu'zhao'ni'ba	我去找你吧	1
 wo'qu'zhao'zhao	我去找找	1
+wo'qu'zheng'qu	我去争取	1
+wo'qu'zhi'ban	我去值班	1
+wo'qu'zi'xun	我去咨询	1
 wo'quan	我全	1
 wo'quan	我劝	1
 wo'quan	握权	1
@@ -1440704,6 +1440922,7 @@ wu'ye'de'fu'wu	物业的服务	1
 wu'ye'de'gong'zuo'ren'yuan	物业的工作人员	1
 wu'ye'de'guan'li	物业的管理	1
 wu'ye'de'nv'ren	午夜的女人	1
+wu'ye'deng'ji	物业等级	1
 wu'ye'di'jin	五叶地锦	1
 wu'ye'di'zhi	物业地址	1
 wu'ye'dian'feng'shan	无叶电风扇	1
@@ -1457540,6 +1457759,7 @@ xia'ci'yao'zhu'yi	下次要注意	1
 xia'ci'yi'ding	下次一定	1
 xia'ci'yi'ding'hai	下次一定还	1
 xia'ci'yi'ding'zhu'yi	下次一定注意	1
+xia'ci'yi'qi	下次一起	1
 xia'ci'yin'ji'du'fu'yu	下刺隐棘杜父鱼	1
 xia'ci'you'ji'hui	下次有机会	1
 xia'ci'you'shi'jian	下次有时间	1
@@ -1463971,6 +1464191,7 @@ xian'dai	先带	1
 xian'dai	先帶	1
 xian'dai	先戴	1
 xian'dai	現代	1
+xian'dai	限贷	1
 xian'dai'ai'qing	现代爱情	1
 xian'dai'ai'qing'gu'shi	现代爱情故事	1
 xian'dai'ai'qing'ju	现代爱情剧	1
@@ -1464501,6 +1464722,7 @@ xian'dai'pa'li'si'di	现代帕里斯帝	1
 xian'dai'pai	現代派	1
 xian'dai'pian	现代片	1
 xian'dai'pian	现代篇	1
+xian'dai'pin	限带品	1
 xian'dai'pin'pai	现代品牌	1
 xian'dai'ping'lun'pai	现代评论派	1
 xian'dai'qi'che	现代汽车	1
@@ -1480488,6 +1480710,7 @@ xiang'jiao'zhu'she'ji	橡胶注射机	1
 xiang'jiao'zhuang	橡胶状	1
 xiang'jiao'zi'dan	橡胶子弹	1
 xiang'jie	乡界	1
+xiang'jie	享界	1
 xiang'jie	想借	1
 xiang'jie	想接	1
 xiang'jie	詳解	1
@@ -1481063,6 +1481286,7 @@ xiang'liang'nei'mo	箱梁内模	1
 xiang'liang'pin'pai	响亮品牌	1
 xiang'liang'san'chong'ji	向量三重积	1
 xiang'liang'shu'ju'jie'gou	向量数据结构	1
+xiang'liang'shu'ju'ku	向量数据库	1
 xiang'liang'tu	向量图	1
 xiang'liang'xian'shi	向量显示	1
 xiang'liang'yu'zhi	箱梁预制	1
@@ -1504731,6 +1504955,7 @@ xiao'yuan'bao'li'shi'jian	校园暴力事件	1
 xiao'yuan'bi	校园币	1
 xiao'yuan'bing	小圆饼	1
 xiao'yuan'bing'xue	校园冰雪	1
+xiao'yuan'can	校园餐	1
 xiao'yuan'can'guan	校园参观	1
 xiao'yuan'can'yin	校园餐饮	1
 xiao'yuan'cao'chang	校园操场	1
@@ -1530751,6 +1530976,7 @@ xing'li'biao	星历表	1
 xing'li'biao'qian	行李标签	1
 xing'li'bin	邢利斌	1
 xing'li'cang	行李舱	1
+xing'li'cha'yan	行李查验	1
 xing'li'chao'zhong	行李超重	1
 xing'li'che	行李車	1
 xing'li'che	行李车	1
@@ -1530806,6 +1531032,7 @@ xing'li'xiang'nei	行李箱内	1
 xing'li'xiang'rong'ji	行李箱容积	1
 xing'li'xiang'zhong	行李箱中	1
 xing'li'xiao'du	行李消毒	1
+xing'li'yan'wu	行李延误	1
 xing'li'you'xi	星力游戏	1
 xing'li'yu'san	星离雨散	1
 xing'li'yu'san	星離雨散	1
@@ -1563299,6 +1563526,7 @@ yan'chang'hui'hou	演唱会后	1
 yan'chang'hui'jia'bin	演唱会嘉宾	1
 yan'chang'hui'jie'shu	演唱会结束	1
 yan'chang'hui'jie'shu'hou	演唱会结束后	1
+yan'chang'hui'jing'ji	演唱会经济	1
 yan'chang'hui'ju'ban	演唱会举办	1
 yan'chang'hui'men'piao	演唱会门票	1
 yan'chang'hui'piao	演唱会票	1
@@ -1564464,6 +1564692,7 @@ yan'fei'yu'san	烟霏雨散	1
 yan'fei'yu'san	煙霏雨散	1
 yan'fen	煙粉	1
 yan'fen	胭粉	1
+yan'fen	颜粉	1
 yan'fen	鹽分	1
 yan'fen	鹽粉	1
 yan'fen'chen	烟粉尘	1
@@ -1565599,6 +1565828,7 @@ yan'ji	筵几	1
 yan'ji	言及	1
 yan'ji	閹雞	1
 yan'ji	阉鸡	1
+yan'ji	验机	1
 yan'ji'ba'jiao'luo	岩棘芭蕉螺	1
 yan'ji'bang	演技棒	1
 yan'ji'bao'biao	演技爆表	1
@@ -1571111,6 +1571341,7 @@ yan'xun'ya'zi	烟熏鸭子	1
 yan'xun'yan'zhuang	烟熏眼妆	1
 yan'ya	岩崖	1
 yan'ya	眼壓	1
+yan'ya	艳压	1
 yan'ya'dan	盐鸭蛋	1
 yan'ya'dan	腌鸭蛋	1
 yan'ya'gao	眼压高	1
@@ -1581627,6 +1581858,7 @@ yao'qi'chong'tian	妖气冲天	1
 yao'qi'chong'tian	妖氣衝天	1
 yao'qi'dong	要启动	1
 yao'qi'dou'peng	妖气斗篷	1
+yao'qi'gan'lan'qiu	腰旗橄榄球	1
 yao'qi'lai	咬起來	1
 yao'qi'lai	咬起来	1
 yao'qi'lai	搖起來	1
@@ -1586792,6 +1587024,7 @@ ye'mu'ya'ji'zi	野木亚纪子	1
 ye'mu'zhi'xia	夜幕之下	1
 ye'mu'zhong	夜幕中	1
 ye'na	也拿	1
+ye'nai	夜奶	1
 ye'nai'bu'ding	椰奶布丁	1
 ye'nai'dong	椰奶冻	1
 ye'nai'fa	叶奈法	1
@@ -1604076,6 +1604309,7 @@ yi'gong'si	以公司	1
 yi'gong'si'che	一共四车	1
 yi'gong'si'ming'yi	以公司名义	1
 yi'gong'si'tian	一共四天	1
+yi'gong'ti	医共体	1
 yi'gong'ti'jian'she	医共体建设	1
 yi'gong'tuan	义工团	1
 yi'gong'tuan'dui	义工团队	1
@@ -1605563,6 +1605797,7 @@ yi'hui'er'zai'jian	一会儿再见	1
 yi'hui'er'zai'kan	一会儿再看	1
 yi'hui'er'zai'lian'xi	一会儿再联系	1
 yi'hui'er'zai'nong	一会儿再弄	1
+yi'hui'er'zai'shuo	一会儿再说	1
 yi'hui'er'zai'xie	一会儿再写	1
 yi'hui'er'zai'zuo	一会儿再做	1
 yi'hui'er'zou	一会儿走	1
@@ -1610456,6 +1610691,7 @@ yi'lai'xing	依赖性	1
 yi'lai'xing	倚賴性	1
 yi'lai'xing	倚赖性	1
 yi'lai'xing'qiang	依赖性强	1
+yi'lai'xing'ren'ge	依赖型人格	1
 yi'lai'xing'ren'ge'zhang'ai	依赖型人格障碍	1
 yi'lai'xing'tai'qiang	依赖性太强	1
 yi'lai'xue'xiao	一来学校	1
@@ -1619432,6 +1619668,7 @@ yi'qie'dou'hai'hao	一切都还好	1
 yi'qie'dou'hai'lai'de'ji	一切都还来得及	1
 yi'qie'dou'hao	一切都好	1
 yi'qie'dou'hao'ban	一切都好办	1
+yi'qie'dou'hao'ma	一切都好吗	1
 yi'qie'dou'hen'hao	一切都很好	1
 yi'qie'dou'hen'jian'dan	一切都很简单	1
 yi'qie'dou'hen'mei'hao	一切都很美好	1
@@ -1657499,6 +1657736,7 @@ ying'zhe'chun'feng	迎着春风	1
 ying'zhe'guang	迎着光	1
 ying'zhe'hai'feng	迎着海风	1
 ying'zhe'han'feng	迎着寒风	1
+ying'zhe'kou	硬折扣	1
 ying'zhe'liao'liao	应者寥寥	1
 ying'zhe'ne	硬着呢	1
 ying'zhe'tai'yang	迎着太阳	1
@@ -1663906,6 +1664144,7 @@ you'diao'xian'le	又掉线了	1
 you'diao'yi'zong'yi'xuan'ran	犹吊遗踪一泫然	1
 you'diao'zhong'guo	游钓中国	1
 you'die	幽蝶	1
+you'die	油碟	1
 you'die'le	又跌了	1
 you'die'you'bi'yu'shi	油鲽游臂鱼虱	1
 you'die'zhuan'zhang	由跌转涨	1
@@ -1666517,6 +1666756,7 @@ you'hui'qu	游回去	1
 you'hui'qu'dao	优惠渠道	1
 you'hui'qu'le	又回去了	1
 you'hui'quan	優惠券	1
+you'hui'quan'bao	优惠券包	1
 you'hui'quan'dai'ma	优惠券代码	1
 you'hui'quan'fa'fang	优惠券发放	1
 you'hui'quan'huo'dong	优惠券活动	1
@@ -1688487,6 +1688727,7 @@ yu'tu'yi'zu	玉兔一族	1
 yu'tu'yin'chan	玉兔银蟾	1
 yu'tui	玉腿	1
 yu'tui'chu	欲退出	1
+yu'tui'mian	预推免	1
 yu'tun'zhen	喻屯镇	1
 yu'tuo'pin	预脱贫	1
 yu'wa'da	余娃达	1
@@ -1690867,6 +1691108,7 @@ yu'yue'qian'zheng	预约签证	1
 yu'yue'qiang'gou	预约抢购	1
 yu'yue'qing'kuang	预约情况	1
 yu'yue'qu'dao	预约渠道	1
+yu'yue'qu'hao	预约取号	1
 yu'yue'quan	预约券	1
 yu'yue're'xian	预约热线	1
 yu'yue'ren	预约人	1
@@ -1711533,6 +1711775,7 @@ zai'dui'an	在对岸	1
 zai'dui'dai	在对待	1
 zai'dui'fang	在对方	1
 zai'dui'hua'kuang	在对话框	1
+zai'dui'jie	再对接	1
 zai'dui'mian	在对面	1
 zai'dui'shou	在对手	1
 zai'dui'wai	在对外	1
@@ -1711819,6 +1712062,7 @@ zai'gang	在崗	1
 zai'gang'gang	在刚刚	1
 zai'gang'kou	在港口	1
 zai'gang'nei	在港内	1
+zai'gang'pei'xun	在岗培训	1
 zai'gang'wei'shang	在岗位上	1
 zai'gang'zai'wei	在岗在位	1
 zai'gang'zhi'gong	在岗职工	1
@@ -1712257,6 +1712501,7 @@ zai'he'shi	再核实	1
 zai'he'shi	在何时	1
 zai'he'shi'bu'guo	再合适不过	1
 zai'he'shi'yan	载荷试验	1
+zai'he'shi'yi'xia	再核实一下	1
 zai'he'shui	再喝水	1
 zai'he'tang	再喝汤	1
 zai'he'ti	再合体	1
@@ -1712399,6 +1712644,7 @@ zai'huang'ma	在皇马	1
 zai'hui	再回	1
 zai'hui	再會	1
 zai'hui'ba	再会吧	1
+zai'hui'bao	再汇报	1
 zai'hui'chang	在会场	1
 zai'hui'da	再回答	1
 zai'hui'da	在回答	1
@@ -1712716,6 +1712962,7 @@ zai'jian'ce	在检测	1
 zai'jian'cha	再检查	1
 zai'jian'cha	在检查	1
 zai'jian'cha'yi'bian	再检查一遍	1
+zai'jian'cha'yi'xia	再检查一下	1
 zai'jian'chi	再坚持	1
 zai'jian'chi	在坚持	1
 zai'jian'chi'ji'tian	再坚持几天	1
@@ -1713157,6 +1713404,7 @@ zai'kan'xue	在看雪	1
 zai'kan'yi'bian	再看一遍	1
 zai'kan'yi'ci	再看一次	1
 zai'kan'yi'kan	再看一看	1
+zai'kan'yi'xia	再看一下	1
 zai'kan'yi'yan	再看一眼	1
 zai'kan'zhe	在看着	1
 zai'kan'zhe'ni	在看着你	1
@@ -1714411,6 +1714659,7 @@ zai'que'fa	在缺乏	1
 zai'que'qian	再缺钱	1
 zai'que'ren	再确认	1
 zai'que'ren	在确认	1
+zai'que'ren'yi'xia	再确认一下	1
 zai'qun'li	在群里	1
 zai'qun'li'fa	在群里发	1
 zai'qun'li'fa'song	在群里发送	1
@@ -1716369,6 +1716618,7 @@ zai'xie'hui	在协会	1
 zai'xie'hui'niang'jia	再写回娘家	1
 zai'xie'shang	再协商	1
 zai'xie'shang	在协商	1
+zai'xie'tiao	再协调	1
 zai'xie'xie	再写写	1
 zai'xie'yi	在协议	1
 zai'xie'yi'bian	再写一遍	1
@@ -1718952,6 +1719202,7 @@ zang'si'lang'ji	贓私狼籍	1
 zang'si'lang'ji	贓私狼藉	1
 zang'si'lang'ji	赃私狼籍	1
 zang'si'lang'ji	赃私狼藉	1
+zang'song'de'fu'li'lian	葬送的芙莉莲	1
 zang'song'diao	葬送掉	1
 zang'song'hao'ju	葬送好局	1
 zang'song'qian'tu	葬送前途	1
@@ -1719943,6 +1720194,7 @@ zao'ge'lun'zi	造个轮子	1
 zao'ge'shou'ji	造个手机	1
 zao'ge'yan	凿个眼	1
 zao'ge'yan'er	凿个眼儿	1
+zao'geng	造梗	1
 zao'gong'ji	遭攻击	1
 zao'gong'zuo	早工作	1
 zao'gou'suo'ci	澡垢索疵	1
@@ -1720878,6 +1721130,7 @@ zao'rui	鑿枘	1
 zao'rui'yuan'fang	凿枘圆方	1
 zao'san'die'shi	早三叠世	1
 zao'sha'shang	造杀伤	1
+zao'shai	早筛	1
 zao'shai'cha	早筛查	1
 zao'shai'zao'zhen	早筛早诊	1
 zao'shan	凿山	1
@@ -1721343,6 +1721596,7 @@ zao'xin'shi	糟心事	1
 zao'xin'shi'er	糟心事儿	1
 zao'xin'tu	灶心土	1
 zao'xin'wen	早新闻	1
+zao'xing	早醒	1
 zao'xing	造形	1
 zao'xing	造星	1
 zao'xing'ba'qi	造型霸气	1
@@ -1729487,6 +1729741,7 @@ zhan'huan'qi'xian	展緩期限	1
 zhan'huang'hu'ren	詹皇湖人	1
 zhan'huang'nong'mei	詹皇浓眉	1
 zhan'hui	展會	1
+zhan'hui	站会	1
 zhan'hui	霑惠	1
 zhan'hui'bao'dao	展会报道	1
 zhan'hui'bei'jing	展会背景	1
@@ -1729788,6 +1730043,7 @@ zhan'jiao'shu'yao	展脚舒腰	1
 zhan'jiao'ye	粘胶液	1
 zhan'jiao'ye	粘膠液	1
 zhan'jiao'zhu'wei	站脚助威	1
+zhan'jie	站姐	1
 zhan'jie'cai'liao	粘接材料	1
 zhan'jie'ceng	粘接层	1
 zhan'jie'gong'yi	粘接工艺	1
@@ -1762883,6 +1763139,7 @@ zheng'fa'zhan'xian	政法战线	1
 zheng'fa'zhi'du	正法直度	1
 zheng'fa'zhi'neng'hua'jian'she	政法智能化建设	1
 zheng'fa'zong'zhi	政法综治	1
+zheng'fan	争番	1
 zheng'fan	正犯	1
 zheng'fan	蒸飯	1
 zheng'fan	蒸饭	1
@@ -1773336,6 +1773593,7 @@ zhi'bo'jian'li	直播间里	1
 zhi'bo'jian'li'mian	直播间里面	1
 zhi'bo'jian'nei	直播间内	1
 zhi'bo'jian'ren'qi	直播间人气	1
+zhi'bo'jian'xia'dan	直播间下单	1
 zhi'bo'jian'zhi'bo	直播间直播	1
 zhi'bo'jian'zhong	直播间中	1
 zhi'bo'jiang'jie	直播讲解	1
@@ -1779955,6 +1780213,7 @@ zhi'ji	之際	1
 zhi'ji	制劑	1
 zhi'ji	只記	1
 zhi'ji	执纪	1
+zhi'ji	智己	1
 zhi'ji	止飢	1
 zhi'ji	治績	1
 zhi'ji	滯積	1
@@ -1780495,6 +1780754,7 @@ zhi'jiao'zuo'biao'xi'zhong	直角坐标系中	1
 zhi'jie	只借	1
 zhi'jie	只接	1
 zhi'jie	志節	1
+zhi'jie	智界	1
 zhi'jie	枝節	1
 zhi'jie	职介	1
 zhi'jie'an	直接按	1
@@ -1786516,6 +1786776,7 @@ zhi'pu'fu'er'gui'er	直匍匐而归耳	1
 zhi'pu'ji'shu	质谱技术	1
 zhi'pu'jian'ce	质谱检测	1
 zhi'pu'lian'yong'yi	质谱联用仪	1
+zhi'pu'qing'yan	智谱清言	1
 zhi'pu'shi	直瀑式	1
 zhi'pu'shi'de'jin'qi'ge'zha	直瀑式的进气格栅	1
 zhi'pu'shi'ge'zha	直瀑式格栅	1
@@ -1791344,6 +1791605,7 @@ zhi'xing'xiao'zu	执行小组	1
 zhi'xing'xie'yi	执行协议	1
 zhi'xing'xin'gui	执行新规	1
 zhi'xing'xin'xi	执行信息	1
+zhi'xing'xin'xi'gong'kai	执行信息公开	1
 zhi'xing'xin'xi'gong'kai'wang	执行信息公开网	1
 zhi'xing'xing	执行刑	1
 zhi'xing'xing	执行型	1
@@ -1794994,6 +1795256,7 @@ zhi'zheng	之争	1
 zhi'zheng	之政	1
 zhi'zheng	之爭	1
 zhi'zheng	之症	1
+zhi'zheng	制证	1
 zhi'zheng	執政	1
 zhi'zheng	指證	1
 zhi'zheng	支正	1
@@ -1807882,6 +1808145,7 @@ zhong'jian'xie	中建协	1
 zhong'jian'xin'xi	中建信息	1
 zhong'jian'xing	中間性	1
 zhong'jian'xing	中间性	1
+zhong'jian'xing'ge	中间性格	1
 zhong'jian'xing'tai	重剑形态	1
 zhong'jian'xiu'xi	中间休息	1
 zhong'jian'xuan'min	中间选民	1
@@ -1817229,6 +1817493,7 @@ zhong'zhen'jing'shen	重振精神	1
 zhong'zhen'shi'qi	重振士气	1
 zhong'zhen'xin'xin	重振信心	1
 zhong'zhen'xiong'feng	重振雄风	1
+zhong'zheng	中症	1
 zhong'zheng'bao	中证报	1
 zhong'zheng'bao'zhang	中症保障	1
 zhong'zheng'bing'fang	重症病房	1
@@ -1819619,6 +1819884,7 @@ zhou'mo'lian'sai	周末联赛	1
 zhou'mo'liang'tian	周末两天	1
 zhou'mo'lv'xing	周末旅行	1
 zhou'mo'lv'you	周末旅游	1
+zhou'mo'men'zhen	周末门诊	1
 zhou'mo'pei'xun	周末培训	1
 zhou'mo'piao'fang	周末票房	1
 zhou'mo'piao'fang'guan'jun	周末票房冠军	1
@@ -1821554,6 +1821820,7 @@ zhu'bing'fang'zhi	猪病防治	1
 zhu'bing'ren	朱炳仁	1
 zhu'bing'wen	朱炳文	1
 zhu'bing'zhong	诸兵种	1
+zhu'bo	助播	1
 zhu'bo	駐波	1
 zhu'bo'bei	主播杯	1
 zhu'bo'bi	驻波比	1
@@ -1821841,6 +1822108,7 @@ zhu'cai'liao	主材料	1
 zhu'cai'pan'pan'fa'dian'qiu	主裁判判罚点球	1
 zhu'cai'pan'yuan	主裁判员	1
 zhu'can	主餐	1
+zhu'can	助餐	1
 zhu'can'dian	助餐点	1
 zhu'can'fu'pin	助残扶贫	1
 zhu'can'fu'wu	助残服务	1
@@ -1824656,6 +1824924,7 @@ zhu'guai'zhang	拄拐杖	1
 zhu'guan	主官	1
 zhu'guan	主觀	1
 zhu'guan	住慣	1
+zhu'guan	助管	1
 zhu'guan	朱观	1
 zhu'guan	豬倌	1
 zhu'guan	贮罐	1
@@ -1827267,6 +1827536,7 @@ zhu'mian'qi	助眠器	1
 zhu'mian'tiao	煮面条	1
 zhu'mian'tiao'chi	煮面条吃	1
 zhu'mian'tuan	主面团	1
+zhu'mian'yin'yue	助眠音乐	1
 zhu'miao	猪苗	1
 zhu'mie	誅滅	1
 zhu'mie'jiu'zu	诛灭九族	1
@@ -1830404,6 +1830674,7 @@ zhu'xia'shi	柱下史	1
 zhu'xia'shui	豬下水	1
 zhu'xia'wang'yan'dui'zi'cha	竹下忘言对紫茶	1
 zhu'xian	主線	1
+zhu'xian	主险	1
 zhu'xian	朱先	1
 zhu'xian	朱弦	1
 zhu'xian	誅仙	1
@@ -1830745,6 +1831016,7 @@ zhu'xue'bao	助学宝	1
 zhu'xue'bu'zhu	助学补助	1
 zhu'xue'chang	猪血肠	1
 zhu'xue'dai'kuan	助學貸款	1
+zhu'xue'dai'kuan'hai'kuan	助学贷款还款	1
 zhu'xue'fan	朱学范	1
 zhu'xue'fu'pin	助学扶贫	1
 zhu'xue'fu'wu	助学服务	1
@@ -1834975,6 +1835247,7 @@ zhuan'fa'guan'zhu	转发关注	1
 zhuan'fa'gui'ze	转发规则	1
 zhuan'fa'guo	转发过	1
 zhuan'fa'guo'lai	转发过来	1
+zhuan'fa'hao'yun	转发好运	1
 zhuan'fa'he'dian'zan	转发和点赞	1
 zhuan'fa'he'fen'xiang	转发和分享	1
 zhuan'fa'he'guan'zhu	转发和关注	1
@@ -1836639,6 +1836912,7 @@ zhuan'pian'lao'ren	专骗老人	1
 zhuan'pian'lao'ren'jia	专骗老人家	1
 zhuan'pian'yi	赚便宜	1
 zhuan'pian'zhong'guo'ren	专骗中国人	1
+zhuan'piao	专票	1
 zhuan'piao'dian'zi'hua	专票电子化	1
 zhuan'pin	轉品	1
 zhuan'ping	转屏	1
@@ -1864977,6 +1865251,7 @@ zou'qun'zhong'lu'xian	走群众路线	1
 zou're	走热	1
 zou'ren'fu	走人夫	1
 zou'ren'le	走人了	1
+zou'ren'qing	走人情	1
 zou'ren'xing'dao	走人行道	1
 zou'ren'xing'heng'dao	走人行横道	1
 zou'rong	鄒容	1
@@ -1867096,6 +1867371,7 @@ zu'lin'chang'di	租赁场地	1
 zu'lin'chang'fang	租赁厂房	1
 zu'lin'che	租赁车	1
 zu'lin'che'liang	租赁车辆	1
+zu'lin'che'wei	租赁车位	1
 zu'lin'cheng'bao	租赁承包	1
 zu'lin'cheng'ben	租赁成本	1
 zu'lin'chu'zu	租赁出租	1
@@ -1879597,6 +1879873,7 @@ zun'ji'shou'fa'hu	遵纪守法户	1
 zun'ji'shou'fa'qing'kuang	遵纪守法情况	1
 zun'ji'shou'fa'yi'shi	遵纪守法意识	1
 zun'jia	尊駕	1
+zun'jie	尊界	1
 zun'jie	撙節	1
 zun'jie	撙节	1
 zun'jing'bie'ren	尊敬别人	1

@@ -19,19 +19,19 @@
     "data/pinyin/phrases/phrase_lexicon.tsv": "e3156ace640902e0164009895c3dedc89bcbd54da581e952f0e88c923bf9a0d0",
     "data/pinyin/phrases/proper_lexicon.tsv": "30350f787ae8bbb4d576cfddc1e0edd7284301546ec20188a93cb9bbdcceff68"
   },
-  "default_pairs_after": 2088924,
+  "default_pairs_after": 2089201,
   "default_pairs_before": 201109,
-  "expanded_pairs": 1887815,
+  "expanded_pairs": 1888092,
   "missing_target_words": 0,
   "new_weights": "uniform project weight 1; not corpus frequency",
   "outputs": {
     "catalog.tsv": {
-      "bytes": 31162141,
-      "sha256": "4ccb6a432f45491e6f52a08b569ed75afc0beda85924f33503605e1c80ad2702"
+      "bytes": 31165828,
+      "sha256": "d05de8db6f0a5cd798a29d8e5d7a02a782f18fea0444e5bf6738d3ec72d3562e"
     },
     "expanded.tsv": {
-      "bytes": 59309795,
-      "sha256": "5c379d119f64c6531cbe8b09ba89b90a9525f165b90066ae8e9ad93c80be1133"
+      "bytes": 59317314,
+      "sha256": "92296efb1ba49aa1f3ae69b41c9a9e344ebebf203096d78fb1100e5fa16742cc"
     },
     "unresolved.txt": {
       "bytes": 225804,
@@ -40,14 +40,14 @@
   },
   "reading_engine": "pypinyin 0.55.0; existing exact words first",
   "reading_kind": {
-    "A": 1887815,
+    "A": 1888092,
     "E": 192527,
     "L": 42663,
     "U": 45313
   },
   "schema_version": 1,
-  "target_sha256": "5067ccf3fdb39dc237fdd8560499e7311720a88b17a215f6a2cf0ca562614ce4",
-  "target_words": 2154640,
+  "target_sha256": "39b32c6c636175dd5742e2e320da6ee9c22d32ae4c919a2fc8d8a21bcbd481b9",
+  "target_words": 2154917,
   "version": "0.2.0",
-  "words": 2168318
+  "words": 2168595
 }

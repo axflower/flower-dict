@@ -3,8 +3,8 @@ use std::collections::HashSet;
 
 #[test]
 fn all_tables_parse_and_default_snapshot_preserves_pairs() {
-    assert_eq!(all_tables().count(), 20);
-    assert_eq!(default_tables().count(), 18);
+    assert_eq!(all_tables().count(), 21);
+    assert_eq!(default_tables().count(), 19);
     assert!(!table("proper").unwrap().default_enabled);
     assert!(!table("legacy-mvp").unwrap().default_enabled);
     let mut all_ids = HashSet::new();
@@ -30,7 +30,7 @@ fn all_tables_parse_and_default_snapshot_preserves_pairs() {
             assert_eq!(count, 803);
         }
     }
-    assert_eq!(default_pairs.len(), 2112294);
+    assert_eq!(default_pairs.len(), 2112575);
     let combined: HashSet<_> = entries(DEFAULT_TSV)
         .map(|r| {
             let e = r.unwrap();
@@ -40,6 +40,17 @@ fn all_tables_parse_and_default_snapshot_preserves_pairs() {
     assert_eq!(default_pairs, combined);
     assert!(combined.contains(&("qing'xu'jia'zhi", "情绪价值")));
     assert!(combined.contains(&("beng'bu'zhu'le", "蚌埠住了")));
+    let recent = table("recent").unwrap();
+    assert!(recent.default_enabled);
+    assert_eq!(recent.license, "MIT");
+    for pair in [
+        ("tai'ku'la", "泰裤辣"),
+        ("cui'pi'da'xue'sheng", "脆皮大学生"),
+        ("ren'zhi'chong'gou", "认知重构"),
+        ("wo'dei'xiang'xiang", "我得想想"),
+    ] {
+        assert!(combined.contains(&pair), "{pair:?}");
+    }
 }
 
 #[test]
@@ -77,8 +88,8 @@ fn complete_vocabulary_preserves_literals_and_tracks_automatic_readings() {
             examples.insert(word.text, word.reading_kind);
         }
     }
-    assert_eq!(counts, [192527, 1887815, 42663, 45313]);
-    assert_eq!(counts.iter().sum::<usize>(), 2168318);
+    assert_eq!(counts, [192527, 1888092, 42663, 45313]);
+    assert_eq!(counts.iter().sum::<usize>(), 2168595);
     assert_eq!(examples.len(), wanted.len());
     assert_eq!(examples["情绪价值"], ReadingKind::Existing);
     assert_eq!(examples["人工智能与大数据"], ReadingKind::Automatic);
