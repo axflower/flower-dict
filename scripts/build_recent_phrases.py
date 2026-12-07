@@ -19,7 +19,7 @@ ROOT = Path(__file__).resolve().parents[1]
 TABLE = Path("data/pinyin/recent_phrases.tsv")
 CHARACTERS = Path("data/pinyin/base_lexicon.tsv")
 READING = re.compile(r"[a-z]+(?:'[a-z]+)*\Z")
-TIER_WEIGHTS = (4096, 2048, 1024, 512, 256, 128)
+TIER_WEIGHTS = (4096, 2048, 1024, 512, 256, 128, 64, 32, 16, 8)
 OTHER_DEFAULT = [
     Path("data/pinyin/base_lexicon.tsv"),
     Path("data/pinyin/phrases/phrase_lexicon.tsv"),

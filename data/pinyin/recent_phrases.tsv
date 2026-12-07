@@ -1,6 +1,6 @@
 # Project-authored recent network and everyday phrases; MIT; manual tier weights, not corpus frequency.
 # Readings reuse existing dictionary readings; words without any reading use pypinyin 0.55.0 and were reviewed by hand.
-# Weight tiers: T1=4096 T2=2048 T3=1024 T4=512 T5=256 T6=128; provenance and limits are in recent_phrases.md.
+# Weight tiers: 4096/2048/1024/512/256/128/64/32/16/8; provenance and limits are in recent_phrases.md.
 # 领域：网络流行语与热词
 yi'nv	乙女	512
 yi'you	乙游	512
@@ -24,14 +24,14 @@ zun'du'jia'du	尊嘟假嘟	512
 wei'kuan'ren	尾款人	1024
 gong'ju'ren	工具人	2048
 lian'ai'nao	恋爱脑	1024
-yue'ji	悦己	2048
+yue'ji	悦己	256
 qing'xu'jia'zhi	情绪价值	2048
 yuan'wang'dan	愿望单	512
 da'gong'ren	打工人	2048
 qiang'hong'bao	抢红包	1024
 ba'cao	拔草	2048
 diao'duan	掉段	512
-da'zi	搭子	2048
+da'zi	搭子	1024
 sa'gou'liang	撒狗粮	1024
 shu'zi'ren	数字人	1024
 wen'chuang	文创	512
@@ -65,7 +65,7 @@ bian'jie'gan	边界感	2048
 tui'tui'tui	退退退	1024
 zao'geng	造梗	512
 dao'de'bang'jia	道德绑架	1024
-bi'lei	避雷	2048
+bi'lei	避雷	512
 dun'gan'li	钝感力	2048
 jian'pan'xia	键盘侠	1024
 fang'chen'mi	防沉迷	512
@@ -116,7 +116,7 @@ shu'ju'yao'su	数据要素	512
 shu'ju'zi'chan	数据资产	512
 wen'xin'yi'yan	文心一言	512
 wen'lv	文旅	512
-sheng'teng	昇腾	512
+sheng'teng	昇腾	256
 zhi'jie	智界	512
 zhi'suan'zhong'xin	智算中心	512
 zhi'neng'ti	智能体	512
@@ -158,7 +158,7 @@ tong'yi'qian'wen	通义千问	512
 liang'zi'tong'xin	量子通信	512
 na'li'zi'dian'chi	钠离子电池	512
 wen'jie	问界	512
-fei'zhu	飞猪	512
+fei'zhu	飞猪	128
 fei'xing'qi'che	飞行汽车	512
 e'le'me	饿了么	512
 shou'fa'jing'ji	首发经济	512
@@ -173,7 +173,7 @@ gong'yu	公域	1024
 fen'xiang'hui	分享会	1024
 jia'ban'shen'qing	加班申请	512
 lao'dong'zhong'cai'wei	劳动仲裁委	512
-fa'ban	发版	2048
+fa'ban	发版	32
 yuan'gong'chi'gu	员工持股	512
 zhou'hui	周会	2048
 hui'gun'fang'an	回滚方案	512
@@ -193,8 +193,8 @@ da'che'bao'xiao	打车报销	512
 ji'neng'ti'sheng	技能提升	512
 la'tong	拉通	1024
 pai'qi'ping'shen	排期评审	512
-ti'xiao	提效	1024
-ti'ce	提测	2048
+ti'xiao	提效	128
+ti'ce	提测	64
 gai'xu'qiu	改需求	1024
 gu'zhang'fu'pan	故障复盘	512
 shu'zi'hua'zhuan'xing	数字化转型	1024
@@ -219,7 +219,7 @@ shi'yong'qi'li'zhi	试用期离职	512
 tiao'xiu	调休	2048
 tiao'xiu'dan	调休单	512
 diao'gang	调岗	2048
-tan'xin	谈薪	1024
+tan'xin	谈薪	512
 tie'piao	贴票	512
 yuan'cheng'xie'zuo	远程协作	1024
 shu'zhi'cai'liao	述职材料	512
@@ -253,7 +253,7 @@ lu'bo'ke	录播课	512
 mu'ke	慕课	512
 tuo'guan'ban	托管班	1024
 jiao'zhao	教招	1024
-jiao'zi	教资	1024
+jiao'zi	教资	512
 wu'ling'dao'xiao'zu	无领导小组	512
 shu'qi'tuo'guan	暑期托管	1024
 ben'ke'yi'pi	本科一批	512
@@ -287,7 +287,7 @@ lin'qi'shi'pin	临期食品	512
 cheng'che'ma	乘车码	512
 fu'wei'kuan	付尾款	512
 fu'kuan'ma	付款码	512
-jia'bao	价保	512
+jia'bao	价保	128
 you'hui'quan'bao	优惠券包	512
 hui'yuan'dian	会员店	512
 hui'yuan'ji'fen	会员积分	512
@@ -391,7 +391,7 @@ te'zhong'bing'shi'lv'you	特种兵式旅游	512
 qian'zheng'zhong'xin	签证中心	512
 yue'che	约车	1024
 wang'yue'che	网约车	2048
-lian'cheng	联程	1024
+lian'cheng	联程	256
 hang'yan'xian	航延险	1024
 hang'ban'qu'xiao	航班取消	512
 hang'zhan'lou	航站楼	2048
@@ -435,7 +435,7 @@ ti'jian'bao'gao	体检报告	512
 ti'zhi'lv	体脂率	512
 er'tong'yi'miao	儿童疫苗	512
 mian'yi'liao'fa	免疫疗法	512
-quan'ma	全马	512
+quan'ma	全马	64
 fen'ji'zhen'liao	分级诊疗	512
 chuang'xin'yao	创新药	512
 lie'yao	劣药	512
@@ -445,7 +445,7 @@ yi'bao'jie'suan	医保结算	512
 yi'bao'tan'pan	医保谈判	1024
 yi'gong'ti	医共体	512
 yi'lian'ti	医联体	512
-ban'ma	半马	512
+ban'ma	半马	256
 shuang'xiang'zhuan'zhen	双向转诊	512
 si'mei'ge'lu'tai	司美格鲁肽	512
 zhou'mo'men'zhen	周末门诊	512
@@ -531,7 +531,7 @@ gao'zhi'cheng'nuo	告知承诺	512
 di'fang'zhai	地方债	512
 cheng'shi'da'nao	城市大脑	512
 zeng'e'zhong'shen'shou	增额终身寿	512
-fu'xiao	复效	512
+fu'xiao	复效	128
 fu'quan	复权	512
 duo'ci'pei'fu	多次赔付	512
 da'bing'bao'xian	大病保险	1024
@@ -544,7 +544,7 @@ ding'qi'shou'xian	定期寿险	512
 shen'pan'liu'cheng	审判流程	512
 jia'cai'xian	家财险	512
 rong'que'shou'li	容缺受理	512
-ping'heng'xing	平衡型	512
+ping'heng'xing	平衡型	128
 nian'jin'xian	年金险	512
 ting'shen'zhi'bo	庭审直播	512
 yan'chi'tui'xiu	延迟退休	1024
@@ -561,14 +561,14 @@ zheng'wu'fu'wu	政务服务	512
 shu'zi'luan'sheng	数字孪生	512
 shu'zi'zheng'fu	数字政府	512
 duan'jiao	断缴	1024
-zhi'ying	止盈	512
+zhi'ying	止盈	256
 hua'dian	滑点	512
 dian'cha	点差	512
 fu'mu'yang'lao	父母养老	1024
 li'cai'xian	理财险	512
 ji'fen'luo'hu	积分落户	1024
 yi'dong'wei'fa'yuan	移动微法院	512
-wen'jian'xing	稳健型	512
+wen'jian'xing	稳健型	16
 deng'dai'qi	等待期	512
 deng'e'ben'jin	等额本金	1024
 zu'he'dai	组合贷	1024
@@ -584,7 +584,7 @@ pei'fu'bi'li	赔付比例	512
 qi'fu'xian	起付线	1024
 kua'sheng'tong'ban	跨省通办	512
 hai'kuan'ji'hua	还款计划	1024
-jin'qu'xing	进取型	512
+jin'qu'xing	进取型	8
 zhui'jia'bao'zheng'jin	追加保证金	512
 zhui'gao	追高	512
 song'zhuan	送转	512
@@ -662,7 +662,7 @@ fan'jiu'zhang	翻旧账	512
 liao'bu'lai	聊不来	512
 liao'de'lai	聊得来	512
 tuo'fen	脱粉	512
-yan'ya	艳压	512
+yan'ya	艳压	128
 ai'te	艾特	512
 ying'xiao'hao	营销号	512
 biao'mian'xiong'di	表面兄弟	512
@@ -680,7 +680,7 @@ tui'quan	退圈	512
 fu'jin'de'ren	附近的人	512
 kao'pu'de	靠谱的	512
 mian'dui'mian'jian'qun	面对面建群	512
-yan'fen	颜粉	512
+yan'fen	颜粉	128
 # 领域：日常口语高频短语
 yi'hui'er'zai'shuo	一会儿再说	2048
 yi'qie'dou'hao'ma	一切都好吗	1024
@@ -894,10 +894,10 @@ mi'feng'dai	密封袋	512
 shao'you	少油	512
 shao'yan	少盐	512
 shao'tang	少糖	512
-gan'die	干碟	512
+gan'die	干碟	128
 da'bao'hui'jia	打包回家	512
 da'bao'dai	打包袋	512
-guo'pi	果啤	512
+guo'pi	果啤	256
 ning'meng'shui	柠檬水	1024
 mei'jiu	梅酒	512
 qi'pao'shui	气泡水	1024
@@ -905,7 +905,7 @@ you'die	油碟	512
 hong'bei'zhi	烘焙纸	512
 shao'shui'hu	烧水壶	512
 men'shao'bei	焖烧杯	512
-niu'you'guo	牛油锅	512
+niu'you'guo	牛油锅	32
 fan'qie'guo	番茄锅	512
 jing'niang	精酿	512
 chun'su	纯素	512
@@ -1054,7 +1054,7 @@ zuo'yi'ji'yi	座椅记忆	512
 zuo'yi'tong'feng	座椅通风	512
 tai'tou'xian'shi	抬头显示	512
 huan'dian'zhan	换电站	1024
-jie'bao	捷豹	512
+jie'bao	捷豹	256
 cha'dian'hun'dong	插电混动	512
 zheng'che'zhi'bao	整车质保	512
 fang'xiang'pan'jia're	方向盘加热	512
@@ -1108,10 +1108,10 @@ da'cheng'lv	达成率	512
 yao'kong'bo'che	遥控泊车	512
 a'wei'ta	阿维塔	512
 sui'che'chong	随车充	512
-ling'pao	零跑	512
+ling'pao	零跑	256
 ling'ke	领克	512
 kui'dian'you'hao	馈电油耗	512
-shou'bao	首保	512
+shou'bao	首保	128
 ma'ke'lai'wen'sen	马克莱文森	512
 ma'pai	马牌	512
 gao'he	高合	512
@@ -1144,7 +1144,7 @@ dian'feng'sai	巅峰赛	256
 nian'fan	年番	256
 de'jia	德甲	512
 zhua'wa'wa	抓娃娃	256
-pai'pian	排片	1024
+pai'pian	排片	256
 pai'qiu'shao'nian	排球少年	512
 xin'fan	新番	256
 xing'lu'gu	星露谷	512
@@ -1161,11 +1161,11 @@ hai'mian'bao'bao	海绵宝宝	512
 huo'ying'ren'zhe	火影忍者	512
 lu'shi'chuan'shuo	炉石传说	512
 wang'zhe'rong'yao	王者荣耀	512
-fan'ju	番剧	1024
+fan'ju	番剧	256
 pi'fu'fan'chang	皮肤返场	256
 zhang'yu'ge	章鱼哥	512
 di'wu'ren'ge	第五人格	512
-lao'fan	老番	256
+lao'fan	老番	32
 zang'song'de'fu'li'lian	葬送的芙莉莲	512
 lan'se'jian'yu	蓝色监狱	512
 qing'xiao'shuo	轻小说	256
@@ -1177,13 +1177,13 @@ hei'shen'hua'wu'kong	黑神话悟空	512
 # 领域：育儿、养老与宠物
 ti'nei'qu'chong	体内驱虫	512
 ti'wai'qu'chong	体外驱虫	512
-er'bao	儿保	1024
+er'bao	儿保	64
 xing'qu'ban	兴趣班	1024
 fen'li'jiao'lv	分离焦虑	1024
 jia'zhuang'dian'ti	加装电梯	512
 zhu'xing'qi	助行器	512
 zhu'can	助餐	512
-ye'nai	夜奶	1024
+ye'nai	夜奶	64
 shi'zhi	失智	512
 ding'dian'tou'wei	定点投喂	512
 chong'wu'bao'xian	宠物保险	512
@@ -1215,7 +1215,7 @@ tuo'ban	托班	1024
 fu'chu	抚触	1024
 hu'li'chuang	护理床	512
 la'la'ku	拉拉裤	1024
-pai'ge	拍嗝	1024
+pai'ge	拍嗝	128
 pai'qi'cao	排气操	1024
 liu'lang'dong'wu	流浪动物	512
 tian'jia'fu'shi	添加辅食	1024
@@ -1224,7 +1224,7 @@ mao'zhu'zi	猫主子	512
 mao'zhua'ban	猫抓板	512
 mao'pa'jia	猫爬架	512
 mao'sha	猫砂	512
-mao'fan	猫饭	512
+mao'fan	猫饭	256
 she'qu'shi'tang	社区食堂	512
 jue'yu'fang'gui	绝育放归	512
 lao'nian'ti'jian	老年体检	512
@@ -1250,7 +1250,7 @@ cheng'se'yu'jing	橙色预警	512
 hong'se'yu'jing	红色预警	512
 fan'wei'da'ka	范围打卡	512
 lan'se'yu'jing	蓝色预警	512
-bu'ban	补班	1024
+bu'ban	补班	512
 tie'chun'lian	贴春联	1024
 lu'mian'jie'bing	路面结冰	512
 lun'zhi'biao	轮值表	512
