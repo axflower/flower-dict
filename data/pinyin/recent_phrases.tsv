@@ -593,7 +593,7 @@ yin'bao'jian	银保监	512
 xian'zhi'xiao'fei	限制消费	512
 xian'zhi'gao'xiao'fei	限制高消费	512
 xian'dai	限贷	1024
-chu'quan	除权	512
+chu'quan	除权	64
 yu'yue'qu'hao	预约取号	512
 feng'xian'deng'ji	风险等级	512
 # 领域：社交、情感与家庭
@@ -1062,7 +1062,7 @@ wu'ren'chu'zu'che	无人出租车	512
 zhi'ji	智己	512
 zhi'neng'jia'shi	智能驾驶	512
 ji'hu	极狐	512
-ji'yue	极越	512
+ji'yue	极越	128
 bo'lin'zhi'sheng	柏林之声	512
 ke'ni'sai'ge	柯尼塞格	512
 hao'mi'bo'lei'da	毫米波雷达	512
