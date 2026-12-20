@@ -11,8 +11,6 @@ jobs:
       matrix:
         os: [ubuntu-latest, windows-latest]
     runs-on: ${{ matrix.os }}
-    env:
-      FLOWER_TEST_SCRATCH: ${{ runner.temp }}
     steps:
       - uses: actions/checkout@v4
       - uses: dtolnay/rust-toolchain@stable
@@ -25,6 +23,8 @@ jobs:
       - run: cargo test --locked
       - run: cargo clippy --locked --all-targets -- -D warnings
       - run: python -m unittest scripts.test_lexicon scripts.test_phrases scripts.test_categories scripts.test_vocabulary
+        env:
+          FLOWER_TEST_SCRATCH: ${{ runner.temp }}
       - run: python scripts/build_lexicon.py --check
       - run: python scripts/build_phrases.py --check
       - run: python scripts/build_categories.py --check
