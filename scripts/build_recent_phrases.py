@@ -96,7 +96,7 @@ def check(root: Path, table: Path = TABLE) -> dict:
             raise ValueError(f"{table}:{number}: invalid pinyin {key!r}")
         if not han_word(text) or len(text) < 2:
             raise ValueError(f"{table}:{number}: text must be a Chinese word of two or more characters")
-        if weight not in (TIER_WEIGHTS if table == TABLE else (8, 128)):
+        if weight not in (TIER_WEIGHTS if table == TABLE else (1, 8, 128)):
             raise ValueError(f"{table}:{number}: weight {weight} is not a documented tier")
         if len(key.split("'")) != len(text):
             raise ValueError(f"{table}:{number}: syllable count does not match {text!r}")

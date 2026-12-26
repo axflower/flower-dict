@@ -30,7 +30,7 @@ fn all_tables_parse_and_default_snapshot_preserves_pairs() {
             assert_eq!(count, 803);
         }
     }
-    assert_eq!(default_pairs.len(), 2112695);
+    assert_eq!(default_pairs.len(), 2112831);
     let combined: HashSet<_> = entries(DEFAULT_TSV)
         .map(|r| {
             let e = r.unwrap();
@@ -56,7 +56,7 @@ fn all_tables_parse_and_default_snapshot_preserves_pairs() {
     assert_eq!(practical.license, "MIT");
     assert!(DEFAULT_TSV.ends_with(practical.tsv));
     let rows: Vec<_> = practical.entries().map(Result::unwrap).collect();
-    assert_eq!(rows.len(), 120);
+    assert_eq!(rows.len(), 256);
     for (key, word, weight) in [
         ("da'yu'yan'mo'xing", "大语言模型", 128),
         ("mo'xing'wei'tiao", "模型微调", 128),
@@ -65,12 +65,25 @@ fn all_tables_parse_and_default_snapshot_preserves_pairs() {
         ("wu'zhang'ai'mo'shi", "无障碍模式", 128),
         ("he'xiao'ma", "核销码", 8),
         ("di'tie'cheng'che'ma", "地铁乘车码", 128),
+        ("zai'xian'gua'hao", "在线挂号", 128),
+        ("jia'zhang'hui'zhi", "家长回执", 128),
+        ("bu'jiao'zuo'ye", "补交作业", 1),
+        ("wu'ye'bao'xiu", "物业报修", 128),
+        ("wu'zhang'ai'dao'hang", "无障碍导航", 128),
+        ("hui'yi'gai'qi", "会议改期", 128),
+        ("chong'xin'pei'dui", "重新配对", 128),
+        ("cai'liao'bu'zheng", "材料补正", 128),
+        ("ci'ku'jiao'yan", "词库校验", 128),
     ] {
         assert!(rows
             .iter()
             .any(|entry| { (entry.pinyin, entry.text, entry.weight) == (key, word, weight) }));
     }
-    for pair in [("hui'yi'lian'jie", "会议连接"), ("he'xiao'ma", "盒小马")] {
+    for pair in [
+        ("hui'yi'lian'jie", "会议连接"),
+        ("he'xiao'ma", "盒小马"),
+        ("bu'jiao'zuo'ye", "不交作业"),
+    ] {
         assert!(combined.contains(&pair), "{pair:?}");
     }
 }
@@ -87,7 +100,7 @@ fn complete_vocabulary_preserves_literals_and_tracks_automatic_readings() {
         .entries()
         .map(|row| row.unwrap().text)
         .collect();
-    assert_eq!(practical.len(), 120);
+    assert_eq!(practical.len(), 256);
     let wanted = [
         "情绪价值",
         "人工智能与大数据",
@@ -120,8 +133,8 @@ fn complete_vocabulary_preserves_literals_and_tracks_automatic_readings() {
         }
     }
     assert!(practical.is_empty());
-    assert_eq!(counts, [192647, 1888092, 42663, 45313]);
-    assert_eq!(counts.iter().sum::<usize>(), 2168715);
+    assert_eq!(counts, [192783, 1888092, 42663, 45313]);
+    assert_eq!(counts.iter().sum::<usize>(), 2168851);
     assert_eq!(examples.len(), wanted.len());
     assert_eq!(examples["情绪价值"], ReadingKind::Existing);
     assert_eq!(examples["人工智能与大数据"], ReadingKind::Automatic);
