@@ -5,6 +5,7 @@ import os
 import tempfile
 import unittest
 
+from scripts import build_recent_phrases as phrases
 from scripts import build_vocabulary as vocab
 
 
@@ -22,6 +23,7 @@ class VocabularyCheckTests(unittest.TestCase):
                 "guo\t国\t2\nhao\t好\t2\nni\t你\t2\nzhong\t中\t2\n",
             "data/pinyin/phrases/phrase_lexicon.tsv": "ni'hao\t你好\t3\n",
             "data/pinyin/everyday_phrases.tsv": "",
+            "data/pinyin/practical_phrases.tsv": "",
             "data/pinyin/phrases/proper_lexicon.tsv": "",
         }
         for path, text in fixtures.items():
@@ -72,6 +74,25 @@ class VocabularyCheckTests(unittest.TestCase):
         path.write_bytes(path.read_bytes().replace(b"\t2\n", b"\t3\n", 1))
         with self.assertRaisesRegex(ValueError, "baseline"):
             vocab.check(self.root)
+
+    def test_practical_phrases_are_new_known_words_with_conservative_weights(self):
+        for path in [*phrases.OTHER_DEFAULT, phrases.TABLE]:
+            (self.root / path).parent.mkdir(parents=True, exist_ok=True)
+            (self.root / path).touch()
+        path = self.root / phrases.PRACTICAL
+        path.write_bytes("guo'zhong\t国中\t128\n".encode())
+        self.assertEqual(phrases.check(self.root, phrases.PRACTICAL)["new_pairs"], 1)
+        with self.assertRaisesRegex(ValueError, "baseline"):
+            vocab.check(self.root)
+        for row, message in [
+            ("ni'hao\t你好\t128", "new word"),
+            ("guo'zhong\t国中\t2048", "documented tier"),
+            ("ni'zhong\t国中\t128", "has no reading"),
+        ]:
+            with self.subTest(row=row):
+                path.write_bytes((row + "\n").encode())
+                with self.assertRaisesRegex(ValueError, message):
+                    phrases.check(self.root, phrases.PRACTICAL)
 
     def test_truncated_snapshot_is_rejected(self):
         (self.folder / "expanded.tsv").write_bytes(b"")

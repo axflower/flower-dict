@@ -26,6 +26,7 @@ pub const DEFAULT_TSV: &str = concat!(
     include_str!("../data/pinyin/vocabulary/expanded.tsv"),
     include_str!("../data/pinyin/rime_ice/lexicon.tsv"),
     include_str!("../data/pinyin/recent_phrases.tsv"),
+    include_str!("../data/pinyin/practical_phrases.tsv"),
 );
 pub static TABLES: &[Table] = &[
     Table {
@@ -175,6 +176,13 @@ pub static TABLES: &[Table] = &[
         default_enabled: true,
         license: "MIT",
     },
+    Table {
+        id: "practical",
+        path: "data/pinyin/practical_phrases.tsv",
+        tsv: include_str!("../data/pinyin/practical_phrases.tsv"),
+        default_enabled: true,
+        license: "MIT",
+    },
 ];
 /// Packaged public asset bytes by exact repository-relative path; unknown paths return None.
 pub fn asset(path: &str) -> Option<&'static [u8]> {
@@ -210,6 +218,12 @@ pub fn asset(path: &str) -> Option<&'static [u8]> {
             Some(include_bytes!("../data/pinyin/recent_phrases.tsv"))
         }
         "data/pinyin/recent_phrases.md" => Some(include_bytes!("../data/pinyin/recent_phrases.md")),
+        "data/pinyin/practical_phrases.tsv" => {
+            Some(include_bytes!("../data/pinyin/practical_phrases.tsv"))
+        }
+        "data/pinyin/practical_phrases.md" => {
+            Some(include_bytes!("../data/pinyin/practical_phrases.md"))
+        }
         "data/pinyin/base_lexicon.tsv" => Some(include_bytes!("../data/pinyin/base_lexicon.tsv")),
         "data/pinyin/categories/animal.tsv" => {
             Some(include_bytes!("../data/pinyin/categories/animal.tsv"))

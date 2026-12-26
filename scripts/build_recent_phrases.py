@@ -1,6 +1,6 @@
-"""Validate the project-authored recent phrase table; --check is offline and never writes.
+"""Validate the project-authored phrase tables; --check is offline and never writes.
 
-The table itself is maintained by hand (see data/pinyin/recent_phrases.md); this
+Both tables are maintained by hand (see their respective Markdown files). This
 script only verifies that every committed row is well formed, uses readings the
 shipped character lexicon actually has, and still raises the weight of its
 pinyin/text pair compared with the other default tables. Rows that no longer
@@ -17,6 +17,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 TABLE = Path("data/pinyin/recent_phrases.tsv")
+PRACTICAL = Path("data/pinyin/practical_phrases.tsv")
 CHARACTERS = Path("data/pinyin/base_lexicon.tsv")
 READING = re.compile(r"[a-z]+(?:'[a-z]+)*\Z")
 TIER_WEIGHTS = (4096, 2048, 1024, 512, 256, 128, 64, 32, 16, 8)
@@ -54,58 +55,67 @@ def character_readings(root: Path) -> dict[str, dict[str, int]]:
     return readings
 
 
-def other_default_pairs(root: Path) -> dict[tuple[str, str], int]:
+def other_default_pairs(root: Path, table: Path = TABLE,
+                        words: set[str] | None = None) -> dict[tuple[str, str], int]:
+    # Both manual tables are small. Only keep potentially overlapping records
+    # from the millions of rows in the default sources.
     pairs: dict[tuple[str, str], int] = {}
-    for path in OTHER_DEFAULT:
-        for line in (root / path).read_text(encoding="utf-8").splitlines():
-            if not line.strip() or line.startswith("#"):
-                continue
-            key, text, raw_weight = line.split("\t")
-            weight = int(raw_weight)
-            pair = (key, text)
-            if weight > pairs.get(pair, 0):
-                pairs[pair] = weight
+    for path in OTHER_DEFAULT + [PRACTICAL if table == TABLE else TABLE]:
+        with (root / path).open(encoding="utf-8") as lines:
+            for line in lines:
+                if not line.strip() or line.startswith("#"):
+                    continue
+                key, text, raw_weight = line.split("\t")
+                if words is None or text in words:
+                    pair = (key, text)
+                    pairs[pair] = max(int(raw_weight), pairs.get(pair, 0))
     return pairs
 
 
-def check(root: Path) -> dict:
+def check(root: Path, table: Path = TABLE) -> dict:
     characters = character_readings(root)
     syllables = {s for readings in characters.values() for key in readings for s in key.split("'")}
-    others = other_default_pairs(root)
-    raw = (root / TABLE).read_bytes()
+    raw = (root / table).read_bytes()
+    lines = raw.decode("utf-8").splitlines()
+    words = {line.split("\t")[1] for line in lines if "\t" in line and not line.startswith("#")}
+    others = other_default_pairs(root, table, words)
+    existing_words = {text for _, text in others}
     seen: set[tuple[str, str]] = set()
     tiers: collections.Counter[int] = collections.Counter()
     added = raised = 0
     from_automatic = 0
-    for number, line in enumerate(raw.decode("utf-8").splitlines(), start=1):
+    for number, line in enumerate(lines, start=1):
         if not line.strip() or line.startswith("#"):
             continue
         fields = line.split("\t")
         if len(fields) != 3:
-            raise ValueError(f"{TABLE}:{number}: expected pinyin, text and weight")
+            raise ValueError(f"{table}:{number}: expected pinyin, text and weight")
         key, text, raw_weight = fields
         weight = int(raw_weight)
         if not READING.fullmatch(key):
-            raise ValueError(f"{TABLE}:{number}: invalid pinyin {key!r}")
+            raise ValueError(f"{table}:{number}: invalid pinyin {key!r}")
         if not han_word(text) or len(text) < 2:
-            raise ValueError(f"{TABLE}:{number}: text must be a Chinese word of two or more characters")
-        if weight not in TIER_WEIGHTS:
-            raise ValueError(f"{TABLE}:{number}: weight {weight} is not a documented tier")
+            raise ValueError(f"{table}:{number}: text must be a Chinese word of two or more characters")
+        if weight not in (TIER_WEIGHTS if table == TABLE else (8, 128)):
+            raise ValueError(f"{table}:{number}: weight {weight} is not a documented tier")
         if len(key.split("'")) != len(text):
-            raise ValueError(f"{TABLE}:{number}: syllable count does not match {text!r}")
+            raise ValueError(f"{table}:{number}: syllable count does not match {text!r}")
         for character, syllable in zip(text, key.split("'")):
             if syllable not in syllables:
-                raise ValueError(f"{TABLE}:{number}: unknown syllable {syllable!r}")
-            if character in characters and syllable not in characters[character]:
-                raise ValueError(f"{TABLE}:{number}: {character!r} has no reading {syllable!r}")
+                raise ValueError(f"{table}:{number}: unknown syllable {syllable!r}")
+            if ((table == PRACTICAL or character in characters)
+                    and syllable not in characters.get(character, {})):
+                raise ValueError(f"{table}:{number}: {character!r} has no reading {syllable!r}")
         pair = (key, text)
         if pair in seen:
-            raise ValueError(f"{TABLE}:{number}: duplicate pair {key} {text}")
+            raise ValueError(f"{table}:{number}: duplicate pair {key} {text}")
         seen.add(pair)
         existing = others.get(pair, 0)
+        if table == PRACTICAL and text in existing_words:
+            raise ValueError(f"{table}:{number}: expected a new word, got {text!r}")
         if existing >= weight:
             raise ValueError(
-                f"{TABLE}:{number}: {key} {text} already has weight {existing}; remove the row"
+                f"{table}:{number}: {key} {text} already has weight {existing}; remove the row"
             )
         if existing == 0:
             added += 1
@@ -128,8 +138,9 @@ def check(root: Path) -> dict:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true", required=True)
+    parser.add_argument("--table", choices=("recent", "practical"), default="recent")
     args = parser.parse_args()
-    report = check(ROOT)
+    report = check(ROOT, PRACTICAL if args.table == "practical" else TABLE)
     print(json.dumps(report, ensure_ascii=True, indent=2))
     return 0
 

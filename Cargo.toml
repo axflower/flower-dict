@@ -73,6 +73,8 @@ include = [
     "data/pinyin/vocabulary/unresolved.txt",
     "data/pinyin/recent_phrases.tsv",
     "data/pinyin/recent_phrases.md",
+    "data/pinyin/practical_phrases.tsv",
+    "data/pinyin/practical_phrases.md",
     "design/static-word-sync.md",
 ]
 

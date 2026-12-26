@@ -28,6 +28,7 @@ def baseline_paths(root: Path):
         Path("data/pinyin/base_lexicon.tsv"),
         Path("data/pinyin/phrases/phrase_lexicon.tsv"),
         Path("data/pinyin/everyday_phrases.tsv"),
+        Path("data/pinyin/practical_phrases.tsv"),
     ]
     paths += [
         p.relative_to(root)

@@ -31,4 +31,6 @@ jobs:
       - run: python scripts/build_phrases.py --check
       - run: python scripts/build_categories.py --check
       - run: python scripts/build_vocabulary.py --check
+      - run: python scripts/build_recent_phrases.py --check
+      - run: python scripts/build_recent_phrases.py --check --table practical
       - run: cargo package --locked --allow-dirty

@@ -3,8 +3,8 @@ use std::collections::HashSet;
 
 #[test]
 fn all_tables_parse_and_default_snapshot_preserves_pairs() {
-    assert_eq!(all_tables().count(), 21);
-    assert_eq!(default_tables().count(), 19);
+    assert_eq!(all_tables().count(), 22);
+    assert_eq!(default_tables().count(), 20);
     assert!(!table("proper").unwrap().default_enabled);
     assert!(!table("legacy-mvp").unwrap().default_enabled);
     let mut all_ids = HashSet::new();
@@ -30,7 +30,7 @@ fn all_tables_parse_and_default_snapshot_preserves_pairs() {
             assert_eq!(count, 803);
         }
     }
-    assert_eq!(default_pairs.len(), 2112575);
+    assert_eq!(default_pairs.len(), 2112695);
     let combined: HashSet<_> = entries(DEFAULT_TSV)
         .map(|r| {
             let e = r.unwrap();
@@ -51,6 +51,28 @@ fn all_tables_parse_and_default_snapshot_preserves_pairs() {
     ] {
         assert!(combined.contains(&pair), "{pair:?}");
     }
+    let practical = table("practical").unwrap();
+    assert!(practical.default_enabled);
+    assert_eq!(practical.license, "MIT");
+    assert!(DEFAULT_TSV.ends_with(practical.tsv));
+    let rows: Vec<_> = practical.entries().map(Result::unwrap).collect();
+    assert_eq!(rows.len(), 120);
+    for (key, word, weight) in [
+        ("da'yu'yan'mo'xing", "大语言模型", 128),
+        ("mo'xing'wei'tiao", "模型微调", 128),
+        ("jie'kou'lian'tiao", "接口联调", 128),
+        ("hui'yi'lian'jie", "会议链接", 8),
+        ("wu'zhang'ai'mo'shi", "无障碍模式", 128),
+        ("he'xiao'ma", "核销码", 8),
+        ("di'tie'cheng'che'ma", "地铁乘车码", 128),
+    ] {
+        assert!(rows
+            .iter()
+            .any(|entry| { (entry.pinyin, entry.text, entry.weight) == (key, word, weight) }));
+    }
+    for pair in [("hui'yi'lian'jie", "会议连接"), ("he'xiao'ma", "盒小马")] {
+        assert!(combined.contains(&pair), "{pair:?}");
+    }
 }
 
 #[test]
@@ -60,6 +82,12 @@ fn complete_vocabulary_preserves_literals_and_tracks_automatic_readings() {
     let mut automatic = HashSet::new();
     let mut counts = [0_usize; 4];
     let mut examples = std::collections::HashMap::new();
+    let mut practical: HashSet<_> = table("practical")
+        .unwrap()
+        .entries()
+        .map(|row| row.unwrap().text)
+        .collect();
+    assert_eq!(practical.len(), 120);
     let wanted = [
         "情绪价值",
         "人工智能与大数据",
@@ -76,7 +104,10 @@ fn complete_vocabulary_preserves_literals_and_tracks_automatic_readings() {
         }
         previous = Some(word.text);
         match word.reading_kind {
-            ReadingKind::Existing => counts[0] += 1,
+            ReadingKind::Existing => {
+                counts[0] += 1;
+                practical.remove(word.text);
+            }
             ReadingKind::Automatic => {
                 counts[1] += 1;
                 automatic.insert(word.text);
@@ -88,8 +119,9 @@ fn complete_vocabulary_preserves_literals_and_tracks_automatic_readings() {
             examples.insert(word.text, word.reading_kind);
         }
     }
-    assert_eq!(counts, [192527, 1888092, 42663, 45313]);
-    assert_eq!(counts.iter().sum::<usize>(), 2168595);
+    assert!(practical.is_empty());
+    assert_eq!(counts, [192647, 1888092, 42663, 45313]);
+    assert_eq!(counts.iter().sum::<usize>(), 2168715);
     assert_eq!(examples.len(), wanted.len());
     assert_eq!(examples["情绪价值"], ReadingKind::Existing);
     assert_eq!(examples["人工智能与大数据"], ReadingKind::Automatic);
